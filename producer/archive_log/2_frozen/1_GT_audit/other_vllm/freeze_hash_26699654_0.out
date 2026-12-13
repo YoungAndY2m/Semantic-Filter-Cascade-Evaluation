@@ -1,0 +1,6 @@
+[4_freeze] dataset=movie substrate=vllm_ministral out_dir=/data/gpfs/projects/punim3020/LM_producer/outputs/clean_frozen/movie_row_all_frozen/vllm/ministral predicates=/data/gpfs/projects/punim3020/LM_producer/predicates/movie_frozen.json
+[freeze] out_dir=/data/gpfs/projects/punim3020/LM_producer/outputs/clean_frozen/movie_row_all_frozen/vllm/ministral
+[freeze] parse_failures=0 empty_matrix_cells=0 n_rows=1352220
+[freeze] predicate_nl_sha256=ca90b6432d05e72380a83a6d7780c88ed77f4cec793490d1761014ae06588481
+[freeze] label_matrix_sha256=eb0b7993df04ffa9732d23e2cd43f936e8e620fbb3a6d3a49ebc2ae28ac8e114
+[freeze] wrote -> /data/gpfs/projects/punim3020/LM_producer/outputs/clean_frozen/movie_row_all_frozen/vllm/ministral/freeze.json

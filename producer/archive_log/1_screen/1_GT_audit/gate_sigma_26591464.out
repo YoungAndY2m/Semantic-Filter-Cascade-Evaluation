@@ -1,0 +1,458 @@
+[3_2_sigma_gate] CROSS_PRESET=qwen100k_vs_gpt10k: 22 run dirs -> /data/gpfs/projects/punim3020/LM_producer/outputs/sigma_cross_substrate.csv
+[3_2_sigma_gate] conda run --no-capture-output -n LM_producer python /data/gpfs/projects/punim3020/LM_producer/outputs/2_sigma_gate.py --dirs /data/gpfs/projects/punim3020/LM_producer/outputs/groundtruth/amazon_row_100k_P11_20/vllm/qwen /data/gpfs/projects/punim3020/LM_producer/outputs/groundtruth/amazon_row_100k_P1_10/vllm/qwen /data/gpfs/projects/punim3020/LM_producer/outputs/groundtruth/amazon_row_100k_P21_30/vllm/qwen /data/gpfs/projects/punim3020/LM_producer/outputs/groundtruth/amazon_row_100k_P31_40/vllm/qwen /data/gpfs/projects/punim3020/LM_producer/outputs/groundtruth/amazon_row_100k_P41_50/vllm/qwen /data/gpfs/projects/punim3020/LM_producer/outputs/groundtruth/amazon_row_100k_P51_60/vllm/qwen /data/gpfs/projects/punim3020/LM_producer/outputs/groundtruth/amazon_row_100k_P61_70/vllm/qwen /data/gpfs/projects/punim3020/LM_producer/outputs/groundtruth/amazon_row_100k_P71_80/vllm/qwen /data/gpfs/projects/punim3020/LM_producer/outputs/groundtruth/amazon_row_100k_P81_90/vllm/qwen /data/gpfs/projects/punim3020/LM_producer/outputs/groundtruth/amazon_row_100k_P91_100/vllm/qwen /data/gpfs/projects/punim3020/LM_producer/outputs/groundtruth/amazon_row_10k_all/llm /data/gpfs/projects/punim3020/LM_producer/outputs/groundtruth/movie_row_100k_P11_20/vllm/qwen /data/gpfs/projects/punim3020/LM_producer/outputs/groundtruth/movie_row_100k_P1_10/vllm/qwen /data/gpfs/projects/punim3020/LM_producer/outputs/groundtruth/movie_row_100k_P21_30/vllm/qwen /data/gpfs/projects/punim3020/LM_producer/outputs/groundtruth/movie_row_100k_P31_40/vllm/qwen /data/gpfs/projects/punim3020/LM_producer/outputs/groundtruth/movie_row_100k_P41_50/vllm/qwen /data/gpfs/projects/punim3020/LM_producer/outputs/groundtruth/movie_row_100k_P51_60/vllm/qwen /data/gpfs/projects/punim3020/LM_producer/outputs/groundtruth/movie_row_100k_P61_70/vllm/qwen /data/gpfs/projects/punim3020/LM_producer/outputs/groundtruth/movie_row_100k_P71_80/vllm/qwen /data/gpfs/projects/punim3020/LM_producer/outputs/groundtruth/movie_row_100k_P81_90/vllm/qwen /data/gpfs/projects/punim3020/LM_producer/outputs/groundtruth/movie_row_100k_P91_100/vllm/qwen /data/gpfs/projects/punim3020/LM_producer/outputs/groundtruth/movie_row_10k_all/llm --fail-on none --cross-csv /data/gpfs/projects/punim3020/LM_producer/outputs/sigma_cross_substrate.csv
+[sigma] amazon_row_100k_P11_20/vllm/qwen ...
+[sigma] amazon_row_100k_P1_10/vllm/qwen ...
+[sigma] amazon_row_100k_P21_30/vllm/qwen ...
+[sigma] amazon_row_100k_P31_40/vllm/qwen ...
+[sigma] amazon_row_100k_P41_50/vllm/qwen ...
+[sigma] amazon_row_100k_P51_60/vllm/qwen ...
+[sigma] amazon_row_100k_P61_70/vllm/qwen ...
+[sigma] amazon_row_100k_P71_80/vllm/qwen ...
+[sigma] amazon_row_100k_P81_90/vllm/qwen ...
+[sigma] amazon_row_100k_P91_100/vllm/qwen ...
+[sigma] amazon_row_10k_all/llm ...
+[sigma] movie_row_100k_P11_20/vllm/qwen ...
+[sigma] movie_row_100k_P1_10/vllm/qwen ...
+[sigma] movie_row_100k_P21_30/vllm/qwen ...
+[sigma] movie_row_100k_P31_40/vllm/qwen ...
+[sigma] movie_row_100k_P41_50/vllm/qwen ...
+[sigma] movie_row_100k_P51_60/vllm/qwen ...
+[sigma] movie_row_100k_P61_70/vllm/qwen ...
+[sigma] movie_row_100k_P71_80/vllm/qwen ...
+[sigma] movie_row_100k_P81_90/vllm/qwen ...
+[sigma] movie_row_100k_P91_100/vllm/qwen ...
+[sigma] movie_row_10k_all/llm ...
+
+wrote /data/gpfs/projects/punim3020/LM_producer/outputs/sigma_report.csv  (400 (run,predicate) rows)
+
+  [WARN ] amazon_row_100k_P11_20/vllm/qwen  P11  EXTREME
+  [OK   ] amazon_row_100k_P11_20/vllm/qwen  P12  OK
+  [OK   ] amazon_row_100k_P11_20/vllm/qwen  P13  OK
+  [OK   ] amazon_row_100k_P11_20/vllm/qwen  P14  OK
+  [OK   ] amazon_row_100k_P11_20/vllm/qwen  P15  OK
+  [OK   ] amazon_row_100k_P11_20/vllm/qwen  P16  OK
+  [OK   ] amazon_row_100k_P11_20/vllm/qwen  P17  OK
+  [OK   ] amazon_row_100k_P11_20/vllm/qwen  P18  OK
+  [OK   ] amazon_row_100k_P11_20/vllm/qwen  P19  OK
+  [WARN ] amazon_row_100k_P11_20/vllm/qwen  P20  EXTREME
+  [OK   ] amazon_row_100k_P1_10/vllm/qwen  P1  OK
+  [OK   ] amazon_row_100k_P1_10/vllm/qwen  P2  OK
+  [OK   ] amazon_row_100k_P1_10/vllm/qwen  P3  OK
+  [OK   ] amazon_row_100k_P1_10/vllm/qwen  P4  OK
+  [OK   ] amazon_row_100k_P1_10/vllm/qwen  P5  OK
+  [OK   ] amazon_row_100k_P1_10/vllm/qwen  P6  OK
+  [OK   ] amazon_row_100k_P1_10/vllm/qwen  P7  OK
+  [OK   ] amazon_row_100k_P1_10/vllm/qwen  P8  OK
+  [OK   ] amazon_row_100k_P1_10/vllm/qwen  P9  OK
+  [OK   ] amazon_row_100k_P1_10/vllm/qwen  P10  OK
+  [OK   ] amazon_row_100k_P21_30/vllm/qwen  P21  OK
+  [WARN ] amazon_row_100k_P21_30/vllm/qwen  P22  EXTREME
+  [OK   ] amazon_row_100k_P21_30/vllm/qwen  P23  OK
+  [WARN ] amazon_row_100k_P21_30/vllm/qwen  P24  EXTREME
+  [WARN ] amazon_row_100k_P21_30/vllm/qwen  P25  EXTREME [thin-minority=24]
+  [OK   ] amazon_row_100k_P21_30/vllm/qwen  P26  OK
+  [OK   ] amazon_row_100k_P21_30/vllm/qwen  P27  OK
+  [OK   ] amazon_row_100k_P21_30/vllm/qwen  P28  OK
+  [OK   ] amazon_row_100k_P21_30/vllm/qwen  P29  OK
+  [OK   ] amazon_row_100k_P21_30/vllm/qwen  P30  OK
+  [OK   ] amazon_row_100k_P31_40/vllm/qwen  P31  OK
+  [OK   ] amazon_row_100k_P31_40/vllm/qwen  P32  OK
+  [OK   ] amazon_row_100k_P31_40/vllm/qwen  P33  OK
+  [OK   ] amazon_row_100k_P31_40/vllm/qwen  P34  OK
+  [WARN ] amazon_row_100k_P31_40/vllm/qwen  P35  EXTREME
+  [OK   ] amazon_row_100k_P31_40/vllm/qwen  P36  OK
+  [OK   ] amazon_row_100k_P31_40/vllm/qwen  P37  OK
+  [OK   ] amazon_row_100k_P31_40/vllm/qwen  P38  OK
+  [OK   ] amazon_row_100k_P31_40/vllm/qwen  P39  OK
+  [OK   ] amazon_row_100k_P31_40/vllm/qwen  P40  OK
+  [WARN ] amazon_row_100k_P41_50/vllm/qwen  P41  EXTREME
+  [WARN ] amazon_row_100k_P41_50/vllm/qwen  P42  EXTREME
+  [OK   ] amazon_row_100k_P41_50/vllm/qwen  P43  OK
+  [OK   ] amazon_row_100k_P41_50/vllm/qwen  P44  OK
+  [WARN ] amazon_row_100k_P41_50/vllm/qwen  P45  EXTREME
+  [OK   ] amazon_row_100k_P41_50/vllm/qwen  P46  OK
+  [OK   ] amazon_row_100k_P41_50/vllm/qwen  P47  OK
+  [OK   ] amazon_row_100k_P41_50/vllm/qwen  P48  OK
+  [OK   ] amazon_row_100k_P41_50/vllm/qwen  P49  OK
+  [OK   ] amazon_row_100k_P41_50/vllm/qwen  P50  OK
+  [OK   ] amazon_row_100k_P51_60/vllm/qwen  P51  OK
+  [OK   ] amazon_row_100k_P51_60/vllm/qwen  P52  OK
+  [OK   ] amazon_row_100k_P51_60/vllm/qwen  P53  OK
+  [WARN ] amazon_row_100k_P51_60/vllm/qwen  P54  EXTREME
+  [OK   ] amazon_row_100k_P51_60/vllm/qwen  P55  OK
+  [OK   ] amazon_row_100k_P51_60/vllm/qwen  P56  OK
+  [OK   ] amazon_row_100k_P51_60/vllm/qwen  P57  OK
+  [OK   ] amazon_row_100k_P51_60/vllm/qwen  P58  OK
+  [OK   ] amazon_row_100k_P51_60/vllm/qwen  P59  OK
+  [OK   ] amazon_row_100k_P51_60/vllm/qwen  P60  OK
+  [OK   ] amazon_row_100k_P61_70/vllm/qwen  P61  OK
+  [OK   ] amazon_row_100k_P61_70/vllm/qwen  P62  OK
+  [OK   ] amazon_row_100k_P61_70/vllm/qwen  P63  OK
+  [OK   ] amazon_row_100k_P61_70/vllm/qwen  P64  OK
+  [WARN ] amazon_row_100k_P61_70/vllm/qwen  P65  OK [guided=0.307]
+  [OK   ] amazon_row_100k_P61_70/vllm/qwen  P66  OK
+  [OK   ] amazon_row_100k_P61_70/vllm/qwen  P67  OK
+  [OK   ] amazon_row_100k_P61_70/vllm/qwen  P68  OK
+  [OK   ] amazon_row_100k_P61_70/vllm/qwen  P69  OK
+  [OK   ] amazon_row_100k_P61_70/vllm/qwen  P70  OK
+  [OK   ] amazon_row_100k_P71_80/vllm/qwen  P71  OK
+  [OK   ] amazon_row_100k_P71_80/vllm/qwen  P72  OK
+  [OK   ] amazon_row_100k_P71_80/vllm/qwen  P73  OK
+  [OK   ] amazon_row_100k_P71_80/vllm/qwen  P74  OK
+  [OK   ] amazon_row_100k_P71_80/vllm/qwen  P75  OK
+  [OK   ] amazon_row_100k_P71_80/vllm/qwen  P76  OK
+  [OK   ] amazon_row_100k_P71_80/vllm/qwen  P77  OK
+  [OK   ] amazon_row_100k_P71_80/vllm/qwen  P78  OK
+  [OK   ] amazon_row_100k_P71_80/vllm/qwen  P79  OK
+  [OK   ] amazon_row_100k_P71_80/vllm/qwen  P80  OK
+  [OK   ] amazon_row_100k_P81_90/vllm/qwen  P81  OK
+  [OK   ] amazon_row_100k_P81_90/vllm/qwen  P82  OK
+  [OK   ] amazon_row_100k_P81_90/vllm/qwen  P83  OK
+  [OK   ] amazon_row_100k_P81_90/vllm/qwen  P84  OK
+  [OK   ] amazon_row_100k_P81_90/vllm/qwen  P85  OK
+  [OK   ] amazon_row_100k_P81_90/vllm/qwen  P86  OK
+  [OK   ] amazon_row_100k_P81_90/vllm/qwen  P87  OK
+  [OK   ] amazon_row_100k_P81_90/vllm/qwen  P88  OK
+  [OK   ] amazon_row_100k_P81_90/vllm/qwen  P89  OK
+  [OK   ] amazon_row_100k_P81_90/vllm/qwen  P90  OK
+  [OK   ] amazon_row_100k_P91_100/vllm/qwen  P91  OK
+  [OK   ] amazon_row_100k_P91_100/vllm/qwen  P92  OK
+  [OK   ] amazon_row_100k_P91_100/vllm/qwen  P93  OK
+  [OK   ] amazon_row_100k_P91_100/vllm/qwen  P94  OK
+  [OK   ] amazon_row_100k_P91_100/vllm/qwen  P95  OK
+  [OK   ] amazon_row_100k_P91_100/vllm/qwen  P96  OK
+  [OK   ] amazon_row_100k_P91_100/vllm/qwen  P97  OK
+  [OK   ] amazon_row_100k_P91_100/vllm/qwen  P98  OK
+  [OK   ] amazon_row_100k_P91_100/vllm/qwen  P99  OK
+  [OK   ] amazon_row_100k_P91_100/vllm/qwen  P100  OK
+  [OK   ] amazon_row_10k_all/llm  P1  OK
+  [OK   ] amazon_row_10k_all/llm  P2  OK
+  [OK   ] amazon_row_10k_all/llm  P3  OK
+  [OK   ] amazon_row_10k_all/llm  P4  OK
+  [OK   ] amazon_row_10k_all/llm  P5  OK
+  [OK   ] amazon_row_10k_all/llm  P6  OK
+  [OK   ] amazon_row_10k_all/llm  P7  OK
+  [OK   ] amazon_row_10k_all/llm  P8  OK
+  [OK   ] amazon_row_10k_all/llm  P9  OK
+  [OK   ] amazon_row_10k_all/llm  P10  OK
+  [WARN ] amazon_row_10k_all/llm  P11  EXTREME
+  [OK   ] amazon_row_10k_all/llm  P12  OK
+  [OK   ] amazon_row_10k_all/llm  P13  OK
+  [OK   ] amazon_row_10k_all/llm  P14  OK
+  [OK   ] amazon_row_10k_all/llm  P15  OK
+  [OK   ] amazon_row_10k_all/llm  P16  OK
+  [OK   ] amazon_row_10k_all/llm  P17  OK
+  [OK   ] amazon_row_10k_all/llm  P18  OK
+  [WARN ] amazon_row_10k_all/llm  P19  EXTREME
+  [WARN ] amazon_row_10k_all/llm  P20  EXTREME
+  [OK   ] amazon_row_10k_all/llm  P21  OK
+  [WARN ] amazon_row_10k_all/llm  P22  EXTREME [thin-minority=23]
+  [OK   ] amazon_row_10k_all/llm  P23  OK
+  [WARN ] amazon_row_10k_all/llm  P24  EXTREME
+  [WARN ] amazon_row_10k_all/llm  P25  EXTREME [thin-minority=8]
+  [OK   ] amazon_row_10k_all/llm  P26  OK
+  [OK   ] amazon_row_10k_all/llm  P27  OK
+  [OK   ] amazon_row_10k_all/llm  P28  OK
+  [OK   ] amazon_row_10k_all/llm  P29  OK
+  [OK   ] amazon_row_10k_all/llm  P30  OK
+  [OK   ] amazon_row_10k_all/llm  P31  OK
+  [OK   ] amazon_row_10k_all/llm  P32  OK
+  [OK   ] amazon_row_10k_all/llm  P33  OK
+  [WARN ] amazon_row_10k_all/llm  P34  EXTREME
+  [WARN ] amazon_row_10k_all/llm  P35  EXTREME
+  [OK   ] amazon_row_10k_all/llm  P36  OK
+  [OK   ] amazon_row_10k_all/llm  P37  OK
+  [WARN ] amazon_row_10k_all/llm  P38  EXTREME
+  [OK   ] amazon_row_10k_all/llm  P39  OK
+  [OK   ] amazon_row_10k_all/llm  P40  OK
+  [WARN ] amazon_row_10k_all/llm  P41  EXTREME [thin-minority=15]
+  [WARN ] amazon_row_10k_all/llm  P42  EXTREME [thin-minority=4]
+  [OK   ] amazon_row_10k_all/llm  P43  OK
+  [OK   ] amazon_row_10k_all/llm  P44  OK
+  [WARN ] amazon_row_10k_all/llm  P45  EXTREME
+  [OK   ] amazon_row_10k_all/llm  P46  OK
+  [WARN ] amazon_row_10k_all/llm  P47  EXTREME
+  [OK   ] amazon_row_10k_all/llm  P48  OK
+  [OK   ] amazon_row_10k_all/llm  P49  OK
+  [OK   ] amazon_row_10k_all/llm  P50  OK
+  [OK   ] amazon_row_10k_all/llm  P51  OK
+  [OK   ] amazon_row_10k_all/llm  P52  OK
+  [OK   ] amazon_row_10k_all/llm  P53  OK
+  [WARN ] amazon_row_10k_all/llm  P54  EXTREME
+  [OK   ] amazon_row_10k_all/llm  P55  OK
+  [OK   ] amazon_row_10k_all/llm  P56  OK
+  [OK   ] amazon_row_10k_all/llm  P57  OK
+  [OK   ] amazon_row_10k_all/llm  P58  OK
+  [OK   ] amazon_row_10k_all/llm  P59  OK
+  [OK   ] amazon_row_10k_all/llm  P60  OK
+  [OK   ] amazon_row_10k_all/llm  P61  OK
+  [WARN ] amazon_row_10k_all/llm  P62  EXTREME
+  [OK   ] amazon_row_10k_all/llm  P63  OK
+  [OK   ] amazon_row_10k_all/llm  P64  OK
+  [OK   ] amazon_row_10k_all/llm  P65  OK
+  [OK   ] amazon_row_10k_all/llm  P66  OK
+  [OK   ] amazon_row_10k_all/llm  P67  OK
+  [OK   ] amazon_row_10k_all/llm  P68  OK
+  [OK   ] amazon_row_10k_all/llm  P69  OK
+  [OK   ] amazon_row_10k_all/llm  P70  OK
+  [OK   ] amazon_row_10k_all/llm  P71  OK
+  [OK   ] amazon_row_10k_all/llm  P72  OK
+  [OK   ] amazon_row_10k_all/llm  P73  OK
+  [OK   ] amazon_row_10k_all/llm  P74  OK
+  [OK   ] amazon_row_10k_all/llm  P75  OK
+  [OK   ] amazon_row_10k_all/llm  P76  OK
+  [OK   ] amazon_row_10k_all/llm  P77  OK
+  [OK   ] amazon_row_10k_all/llm  P78  OK
+  [OK   ] amazon_row_10k_all/llm  P79  OK
+  [OK   ] amazon_row_10k_all/llm  P80  OK
+  [OK   ] amazon_row_10k_all/llm  P81  OK
+  [OK   ] amazon_row_10k_all/llm  P82  OK
+  [OK   ] amazon_row_10k_all/llm  P83  OK
+  [OK   ] amazon_row_10k_all/llm  P84  OK
+  [OK   ] amazon_row_10k_all/llm  P85  OK
+  [OK   ] amazon_row_10k_all/llm  P86  OK
+  [WARN ] amazon_row_10k_all/llm  P87  EXTREME
+  [OK   ] amazon_row_10k_all/llm  P88  OK
+  [OK   ] amazon_row_10k_all/llm  P89  OK
+  [OK   ] amazon_row_10k_all/llm  P90  OK
+  [WARN ] amazon_row_10k_all/llm  P91  EXTREME
+  [WARN ] amazon_row_10k_all/llm  P92  EXTREME
+  [OK   ] amazon_row_10k_all/llm  P93  OK
+  [WARN ] amazon_row_10k_all/llm  P94  EXTREME
+  [OK   ] amazon_row_10k_all/llm  P95  OK
+  [WARN ] amazon_row_10k_all/llm  P96  EXTREME
+  [OK   ] amazon_row_10k_all/llm  P97  OK
+  [OK   ] amazon_row_10k_all/llm  P98  OK
+  [WARN ] amazon_row_10k_all/llm  P99  EXTREME [thin-minority=2]
+  [OK   ] amazon_row_10k_all/llm  P100  OK
+  [WARN ] movie_row_100k_P11_20/vllm/qwen  P11  EXTREME
+  [OK   ] movie_row_100k_P11_20/vllm/qwen  P12  OK
+  [OK   ] movie_row_100k_P11_20/vllm/qwen  P13  OK
+  [OK   ] movie_row_100k_P11_20/vllm/qwen  P14  OK
+  [OK   ] movie_row_100k_P11_20/vllm/qwen  P15  OK
+  [WARN ] movie_row_100k_P11_20/vllm/qwen  P16  EXTREME
+  [OK   ] movie_row_100k_P11_20/vllm/qwen  P17  OK
+  [OK   ] movie_row_100k_P11_20/vllm/qwen  P18  OK
+  [OK   ] movie_row_100k_P11_20/vllm/qwen  P19  OK
+  [WARN ] movie_row_100k_P11_20/vllm/qwen  P20  EXTREME
+  [OK   ] movie_row_100k_P1_10/vllm/qwen  P1  OK
+  [OK   ] movie_row_100k_P1_10/vllm/qwen  P2  OK
+  [OK   ] movie_row_100k_P1_10/vllm/qwen  P3  OK
+  [OK   ] movie_row_100k_P1_10/vllm/qwen  P4  OK
+  [OK   ] movie_row_100k_P1_10/vllm/qwen  P5  OK
+  [OK   ] movie_row_100k_P1_10/vllm/qwen  P6  OK
+  [OK   ] movie_row_100k_P1_10/vllm/qwen  P7  OK
+  [OK   ] movie_row_100k_P1_10/vllm/qwen  P8  OK
+  [OK   ] movie_row_100k_P1_10/vllm/qwen  P9  OK
+  [OK   ] movie_row_100k_P1_10/vllm/qwen  P10  OK
+  [OK   ] movie_row_100k_P21_30/vllm/qwen  P21  OK
+  [WARN ] movie_row_100k_P21_30/vllm/qwen  P22  EXTREME
+  [OK   ] movie_row_100k_P21_30/vllm/qwen  P23  OK
+  [WARN ] movie_row_100k_P21_30/vllm/qwen  P24  EXTREME
+  [OK   ] movie_row_100k_P21_30/vllm/qwen  P25  OK
+  [OK   ] movie_row_100k_P21_30/vllm/qwen  P26  OK
+  [OK   ] movie_row_100k_P21_30/vllm/qwen  P27  OK
+  [OK   ] movie_row_100k_P21_30/vllm/qwen  P28  OK
+  [OK   ] movie_row_100k_P21_30/vllm/qwen  P29  OK
+  [OK   ] movie_row_100k_P21_30/vllm/qwen  P30  OK
+  [OK   ] movie_row_100k_P31_40/vllm/qwen  P31  OK
+  [OK   ] movie_row_100k_P31_40/vllm/qwen  P32  OK
+  [OK   ] movie_row_100k_P31_40/vllm/qwen  P33  OK
+  [OK   ] movie_row_100k_P31_40/vllm/qwen  P34  OK
+  [OK   ] movie_row_100k_P31_40/vllm/qwen  P35  OK
+  [OK   ] movie_row_100k_P31_40/vllm/qwen  P36  OK
+  [WARN ] movie_row_100k_P31_40/vllm/qwen  P37  EXTREME
+  [OK   ] movie_row_100k_P31_40/vllm/qwen  P38  OK
+  [WARN ] movie_row_100k_P31_40/vllm/qwen  P39  EXTREME
+  [WARN ] movie_row_100k_P31_40/vllm/qwen  P40  EXTREME
+  [OK   ] movie_row_100k_P41_50/vllm/qwen  P41  OK
+  [OK   ] movie_row_100k_P41_50/vllm/qwen  P42  OK
+  [OK   ] movie_row_100k_P41_50/vllm/qwen  P43  OK
+  [OK   ] movie_row_100k_P41_50/vllm/qwen  P44  OK
+  [OK   ] movie_row_100k_P41_50/vllm/qwen  P45  OK
+  [OK   ] movie_row_100k_P41_50/vllm/qwen  P46  OK
+  [OK   ] movie_row_100k_P41_50/vllm/qwen  P47  OK
+  [OK   ] movie_row_100k_P41_50/vllm/qwen  P48  OK
+  [OK   ] movie_row_100k_P41_50/vllm/qwen  P49  OK
+  [OK   ] movie_row_100k_P41_50/vllm/qwen  P50  OK
+  [WARN ] movie_row_100k_P51_60/vllm/qwen  P51  EXTREME
+  [OK   ] movie_row_100k_P51_60/vllm/qwen  P52  OK
+  [OK   ] movie_row_100k_P51_60/vllm/qwen  P53  OK
+  [OK   ] movie_row_100k_P51_60/vllm/qwen  P54  OK
+  [OK   ] movie_row_100k_P51_60/vllm/qwen  P55  OK
+  [OK   ] movie_row_100k_P51_60/vllm/qwen  P56  OK
+  [OK   ] movie_row_100k_P51_60/vllm/qwen  P57  OK
+  [WARN ] movie_row_100k_P51_60/vllm/qwen  P58  EXTREME
+  [OK   ] movie_row_100k_P51_60/vllm/qwen  P59  OK
+  [WARN ] movie_row_100k_P51_60/vllm/qwen  P60  EXTREME
+  [WARN ] movie_row_100k_P61_70/vllm/qwen  P61  EXTREME
+  [OK   ] movie_row_100k_P61_70/vllm/qwen  P62  OK
+  [OK   ] movie_row_100k_P61_70/vllm/qwen  P63  OK
+  [OK   ] movie_row_100k_P61_70/vllm/qwen  P64  OK
+  [OK   ] movie_row_100k_P61_70/vllm/qwen  P65  OK
+  [OK   ] movie_row_100k_P61_70/vllm/qwen  P66  OK
+  [OK   ] movie_row_100k_P61_70/vllm/qwen  P67  OK
+  [OK   ] movie_row_100k_P61_70/vllm/qwen  P68  OK
+  [OK   ] movie_row_100k_P61_70/vllm/qwen  P69  OK
+  [OK   ] movie_row_100k_P61_70/vllm/qwen  P70  OK
+  [OK   ] movie_row_100k_P71_80/vllm/qwen  P71  OK
+  [OK   ] movie_row_100k_P71_80/vllm/qwen  P72  OK
+  [OK   ] movie_row_100k_P71_80/vllm/qwen  P73  OK
+  [OK   ] movie_row_100k_P71_80/vllm/qwen  P74  OK
+  [OK   ] movie_row_100k_P71_80/vllm/qwen  P75  OK
+  [OK   ] movie_row_100k_P71_80/vllm/qwen  P76  OK
+  [OK   ] movie_row_100k_P71_80/vllm/qwen  P77  OK
+  [OK   ] movie_row_100k_P71_80/vllm/qwen  P78  OK
+  [OK   ] movie_row_100k_P71_80/vllm/qwen  P79  OK
+  [OK   ] movie_row_100k_P71_80/vllm/qwen  P80  OK
+  [OK   ] movie_row_100k_P81_90/vllm/qwen  P81  OK
+  [OK   ] movie_row_100k_P81_90/vllm/qwen  P82  OK
+  [OK   ] movie_row_100k_P81_90/vllm/qwen  P83  OK
+  [OK   ] movie_row_100k_P81_90/vllm/qwen  P84  OK
+  [OK   ] movie_row_100k_P81_90/vllm/qwen  P85  OK
+  [OK   ] movie_row_100k_P81_90/vllm/qwen  P86  OK
+  [OK   ] movie_row_100k_P81_90/vllm/qwen  P87  OK
+  [OK   ] movie_row_100k_P81_90/vllm/qwen  P88  OK
+  [OK   ] movie_row_100k_P81_90/vllm/qwen  P89  OK
+  [OK   ] movie_row_100k_P81_90/vllm/qwen  P90  OK
+  [OK   ] movie_row_100k_P91_100/vllm/qwen  P91  OK
+  [OK   ] movie_row_100k_P91_100/vllm/qwen  P92  OK
+  [OK   ] movie_row_100k_P91_100/vllm/qwen  P93  OK
+  [OK   ] movie_row_100k_P91_100/vllm/qwen  P94  OK
+  [OK   ] movie_row_100k_P91_100/vllm/qwen  P95  OK
+  [OK   ] movie_row_100k_P91_100/vllm/qwen  P96  OK
+  [OK   ] movie_row_100k_P91_100/vllm/qwen  P97  OK
+  [OK   ] movie_row_100k_P91_100/vllm/qwen  P98  OK
+  [OK   ] movie_row_100k_P91_100/vllm/qwen  P99  OK
+  [OK   ] movie_row_100k_P91_100/vllm/qwen  P100  OK
+  [OK   ] movie_row_10k_all/llm  P1  OK
+  [OK   ] movie_row_10k_all/llm  P2  OK
+  [OK   ] movie_row_10k_all/llm  P3  OK
+  [OK   ] movie_row_10k_all/llm  P4  OK
+  [OK   ] movie_row_10k_all/llm  P5  OK
+  [WARN ] movie_row_10k_all/llm  P6  EXTREME
+  [OK   ] movie_row_10k_all/llm  P7  OK
+  [OK   ] movie_row_10k_all/llm  P8  OK
+  [OK   ] movie_row_10k_all/llm  P9  OK
+  [OK   ] movie_row_10k_all/llm  P10  OK
+  [WARN ] movie_row_10k_all/llm  P11  EXTREME [thin-minority=15]
+  [OK   ] movie_row_10k_all/llm  P12  OK
+  [OK   ] movie_row_10k_all/llm  P13  OK
+  [OK   ] movie_row_10k_all/llm  P14  OK
+  [OK   ] movie_row_10k_all/llm  P15  OK
+  [WARN ] movie_row_10k_all/llm  P16  EXTREME [thin-minority=20]
+  [OK   ] movie_row_10k_all/llm  P17  OK
+  [WARN ] movie_row_10k_all/llm  P18  EXTREME
+  [OK   ] movie_row_10k_all/llm  P19  OK
+  [WARN ] movie_row_10k_all/llm  P20  EXTREME
+  [OK   ] movie_row_10k_all/llm  P21  OK
+  [WARN ] movie_row_10k_all/llm  P22  EXTREME
+  [WARN ] movie_row_10k_all/llm  P23  EXTREME
+  [WARN ] movie_row_10k_all/llm  P24  EXTREME [thin-minority=5]
+  [OK   ] movie_row_10k_all/llm  P25  OK
+  [OK   ] movie_row_10k_all/llm  P26  OK
+  [OK   ] movie_row_10k_all/llm  P27  OK
+  [OK   ] movie_row_10k_all/llm  P28  OK
+  [OK   ] movie_row_10k_all/llm  P29  OK
+  [OK   ] movie_row_10k_all/llm  P30  OK
+  [OK   ] movie_row_10k_all/llm  P31  OK
+  [OK   ] movie_row_10k_all/llm  P32  OK
+  [OK   ] movie_row_10k_all/llm  P33  OK
+  [OK   ] movie_row_10k_all/llm  P34  OK
+  [OK   ] movie_row_10k_all/llm  P35  OK
+  [OK   ] movie_row_10k_all/llm  P36  OK
+  [OK   ] movie_row_10k_all/llm  P37  OK
+  [OK   ] movie_row_10k_all/llm  P38  OK
+  [WARN ] movie_row_10k_all/llm  P39  EXTREME
+  [WARN ] movie_row_10k_all/llm  P40  EXTREME [thin-minority=13]
+  [OK   ] movie_row_10k_all/llm  P41  OK
+  [OK   ] movie_row_10k_all/llm  P42  OK
+  [OK   ] movie_row_10k_all/llm  P43  OK
+  [OK   ] movie_row_10k_all/llm  P44  OK
+  [OK   ] movie_row_10k_all/llm  P45  OK
+  [OK   ] movie_row_10k_all/llm  P46  OK
+  [OK   ] movie_row_10k_all/llm  P47  OK
+  [WARN ] movie_row_10k_all/llm  P48  EXTREME [thin-minority=10]
+  [WARN ] movie_row_10k_all/llm  P49  EXTREME
+  [OK   ] movie_row_10k_all/llm  P50  OK
+  [WARN ] movie_row_10k_all/llm  P51  EXTREME
+  [OK   ] movie_row_10k_all/llm  P52  OK
+  [OK   ] movie_row_10k_all/llm  P53  OK
+  [WARN ] movie_row_10k_all/llm  P54  EXTREME
+  [OK   ] movie_row_10k_all/llm  P55  OK
+  [WARN ] movie_row_10k_all/llm  P56  EXTREME
+  [OK   ] movie_row_10k_all/llm  P57  OK
+  [WARN ] movie_row_10k_all/llm  P58  EXTREME
+  [OK   ] movie_row_10k_all/llm  P59  OK
+  [OK   ] movie_row_10k_all/llm  P60  OK
+  [WARN ] movie_row_10k_all/llm  P61  EXTREME
+  [OK   ] movie_row_10k_all/llm  P62  OK
+  [OK   ] movie_row_10k_all/llm  P63  OK
+  [OK   ] movie_row_10k_all/llm  P64  OK
+  [WARN ] movie_row_10k_all/llm  P65  EXTREME
+  [OK   ] movie_row_10k_all/llm  P66  OK
+  [OK   ] movie_row_10k_all/llm  P67  OK
+  [OK   ] movie_row_10k_all/llm  P68  OK
+  [WARN ] movie_row_10k_all/llm  P69  EXTREME
+  [OK   ] movie_row_10k_all/llm  P70  OK
+  [OK   ] movie_row_10k_all/llm  P71  OK
+  [OK   ] movie_row_10k_all/llm  P72  OK
+  [OK   ] movie_row_10k_all/llm  P73  OK
+  [OK   ] movie_row_10k_all/llm  P74  OK
+  [OK   ] movie_row_10k_all/llm  P75  OK
+  [WARN ] movie_row_10k_all/llm  P76  EXTREME
+  [WARN ] movie_row_10k_all/llm  P77  EXTREME
+  [OK   ] movie_row_10k_all/llm  P78  OK
+  [OK   ] movie_row_10k_all/llm  P79  OK
+  [OK   ] movie_row_10k_all/llm  P80  OK
+  [WARN ] movie_row_10k_all/llm  P81  EXTREME
+  [OK   ] movie_row_10k_all/llm  P82  OK
+  [OK   ] movie_row_10k_all/llm  P83  OK
+  [OK   ] movie_row_10k_all/llm  P84  OK
+  [OK   ] movie_row_10k_all/llm  P85  OK
+  [WARN ] movie_row_10k_all/llm  P86  EXTREME [thin-minority=6]
+  [OK   ] movie_row_10k_all/llm  P87  OK
+  [OK   ] movie_row_10k_all/llm  P88  OK
+  [WARN ] movie_row_10k_all/llm  P89  EXTREME
+  [OK   ] movie_row_10k_all/llm  P90  OK
+  [OK   ] movie_row_10k_all/llm  P91  OK
+  [OK   ] movie_row_10k_all/llm  P92  OK
+  [OK   ] movie_row_10k_all/llm  P93  OK
+  [OK   ] movie_row_10k_all/llm  P94  OK
+  [OK   ] movie_row_10k_all/llm  P95  OK
+  [WARN ] movie_row_10k_all/llm  P96  EXTREME
+  [OK   ] movie_row_10k_all/llm  P97  OK
+  [WARN ] movie_row_10k_all/llm  P98  EXTREME
+  [OK   ] movie_row_10k_all/llm  P99  OK
+  [OK   ] movie_row_10k_all/llm  P100  OK
+
+[sigma] cross-substrate (per dataset+predicate, ≥2 substrates):
+  amazon P3: vllm/qwen:0.298/OK, llm/gpt:0.606/OK  -- σ disagreement Δ=0.308 -> artifact suspect
+  amazon P49: vllm/qwen:0.285/OK, llm/gpt:0.600/OK  -- σ disagreement Δ=0.315 -> artifact suspect
+  amazon P59: vllm/qwen:0.630/OK, llm/gpt:0.222/OK  -- σ disagreement Δ=0.408 -> artifact suspect
+  amazon P72: vllm/qwen:0.337/OK, llm/gpt:0.034/OK  -- σ disagreement Δ=0.302 -> artifact suspect
+  amazon P87: vllm/qwen:0.627/OK, llm/gpt:0.996/EXTREME  -- σ disagreement Δ=0.369 -> artifact suspect
+  amazon P89: vllm/qwen:0.426/OK, llm/gpt:0.120/OK  -- σ disagreement Δ=0.306 -> artifact suspect
+  amazon P91: vllm/qwen:0.779/OK, llm/gpt:0.017/EXTREME  -- σ disagreement Δ=0.761 -> artifact suspect
+  amazon P92: vllm/qwen:0.320/OK, llm/gpt:0.012/EXTREME  -- σ disagreement Δ=0.307 -> artifact suspect
+  amazon P98: vllm/qwen:0.054/OK, llm/gpt:0.517/OK  -- σ disagreement Δ=0.463 -> artifact suspect
+  movie P31: vllm/qwen:0.821/OK, llm/gpt:0.421/OK  -- σ disagreement Δ=0.400 -> artifact suspect
+  movie P53: vllm/qwen:0.398/OK, llm/gpt:0.970/OK  -- σ disagreement Δ=0.571 -> artifact suspect
+  movie P68: vllm/qwen:0.339/OK, llm/gpt:0.025/OK  -- σ disagreement Δ=0.314 -> artifact suspect
+  movie P7: vllm/qwen:0.530/OK, llm/gpt:0.160/OK  -- σ disagreement Δ=0.370 -> artifact suspect
+  movie P74: vllm/qwen:0.443/OK, llm/gpt:0.090/OK  -- σ disagreement Δ=0.354 -> artifact suspect
+
+wrote /data/gpfs/projects/punim3020/LM_producer/outputs/sigma_cross_substrate.csv  (200 dataset×predicate pairs)
+  amazon:
+     73  agree-ok
+     11  artifact-suspect(one-extreme)
+     10  real-rare(both-extreme)
+      6  sigma-disagreement
+  movie:
+     67  agree-ok
+     18  artifact-suspect(one-extreme)
+     10  real-rare(both-extreme)
+      5  sigma-disagreement
+
+[sigma] 22 run(s), 400 predicate-columns: 0 ERROR, 70 WARN, 330 OK  (fail-on=none)
+[sigma] NOTE: σ alone does NOT pick freeze predicates — also require non-degeneracy across substrates AND correlated+orthogonal coverage. Pass 1_audit.py first.

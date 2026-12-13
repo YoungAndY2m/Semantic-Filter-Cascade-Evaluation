@@ -1,0 +1,627 @@
+{
+  "scenario": "amazon",
+  "dataset": "SemBench Amazon reviews (Reviews.csv; semantic predicates over Summary and Text)",
+  "predicates": [
+    {
+      "id": "P1",
+      "nl": "Does the summary identify the reviewed item as a grocery product or pet food?",
+      "R": "low",
+      "D": "low",
+      "family": [
+        "Equality"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "Summary"
+        ]
+      }
+    },
+    {
+      "id": "P2",
+      "nl": "Is the review primarily about product quality rather than seller service?",
+      "R": "low",
+      "D": "low",
+      "family": [
+        "Negation",
+        "Ordinal"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "Text"
+        ]
+      }
+    },
+    {
+      "id": "P3",
+      "nl": "Does the review mainly evaluate sensory quality?",
+      "R": "low",
+      "D": "low",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "Text"
+        ]
+      }
+    },
+    {
+      "id": "P5",
+      "nl": "Does the review mention what the product is made from?",
+      "R": "low",
+      "D": "low",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "Text"
+        ]
+      }
+    },
+    {
+      "id": "P7",
+      "nl": "Does the review mention a ingredient-safety concern such as allergy?",
+      "R": "low",
+      "D": "high",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "Text"
+        ]
+      }
+    },
+    {
+      "id": "P8",
+      "nl": "Does the review confirm that the product served its intended use?",
+      "R": "low",
+      "D": "low",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "Text"
+        ]
+      }
+    },
+    {
+      "id": "P9",
+      "nl": "Does the review explicitly name a brand or marketplace platform?",
+      "R": "low",
+      "D": "high",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "Text"
+        ]
+      }
+    },
+    {
+      "id": "P10",
+      "nl": "Does the review explain why the reviewer wanted to buy the product?",
+      "R": "low",
+      "D": "low",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "Text"
+        ]
+      }
+    },
+    {
+      "id": "P12",
+      "nl": "Is this review POSITIVE about the product?",
+      "R": "low",
+      "D": "low",
+      "family": [
+        "Equality"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "Text"
+        ]
+      }
+    },
+    {
+      "id": "P13",
+      "nl": "Is this review NEGATIVE about the product?",
+      "R": "low",
+      "D": "low",
+      "family": [
+        "Equality"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "Text"
+        ]
+      }
+    },
+    {
+      "id": "P14",
+      "nl": "Does the review explicitly use recommendation or warning language?",
+      "R": "low",
+      "D": "low",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "Text"
+        ]
+      }
+    },
+    {
+      "id": "P18",
+      "nl": "Does the review say the product did not match the advertised description?",
+      "R": "low",
+      "D": "low",
+      "family": [
+        "Negation",
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "Text"
+        ]
+      }
+    },
+    {
+      "id": "P28",
+      "nl": "Does the review mention repeated or long-term use over time?",
+      "R": "low",
+      "D": "low",
+      "family": [
+        "Temporal"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "Text"
+        ]
+      }
+    },
+    {
+      "id": "P33",
+      "nl": "Does the review contrast this product with a more expensive or competing brand?",
+      "R": "low",
+      "D": "high",
+      "family": [
+        "Ordinal"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "Text"
+        ]
+      }
+    },
+    {
+      "id": "P37",
+      "nl": "Does the review say the product was not worth buying?",
+      "R": "low",
+      "D": "low",
+      "family": [
+        "Equality"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "Text"
+        ]
+      }
+    },
+    {
+      "id": "P39",
+      "nl": "Does the review mention a numeric quantity?",
+      "R": "low",
+      "D": "low",
+      "family": [
+        "Ordinal"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "Text"
+        ]
+      }
+    },
+    {
+      "id": "P48",
+      "nl": "Does the review report that someone besides the reviewer thought the product was good?",
+      "R": "low",
+      "D": "low",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "Text"
+        ]
+      }
+    },
+    {
+      "id": "P57",
+      "nl": "Does the review judge whether the product's physical form was appropriate for its intended use?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "Text"
+        ]
+      }
+    },
+    {
+      "id": "P59",
+      "nl": "Does the review imply the product is suitable for another specific user group?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "Text"
+        ]
+      }
+    },
+    {
+      "id": "P63",
+      "nl": "Is the review primarily a narrative about personal use rather than a short product rating?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Negation",
+        "Ordinal"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "Text"
+        ]
+      }
+    },
+    {
+      "id": "P64",
+      "nl": "Is the review written as advice to future buyers rather than only as a personal diary?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Negation",
+        "Ordinal"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "Text"
+        ]
+      }
+    },
+    {
+      "id": "P67",
+      "nl": "Does the review imply a positive recommendation even if it never explicitly says recommend?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Negation",
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "Text"
+        ]
+      }
+    },
+    {
+      "id": "P70",
+      "nl": "Does the review imply the reviewer would not buy again even without saying so directly?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Negation",
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "Text"
+        ]
+      }
+    },
+    {
+      "id": "P73",
+      "nl": "Does the review imply unusually high satisfaction from multiple positive cues?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "Text"
+        ]
+      }
+    },
+    {
+      "id": "P74",
+      "nl": "Does the review imply unusually high dissatisfaction from multiple complaint cues?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "Text"
+        ]
+      }
+    },
+    {
+      "id": "P76",
+      "nl": "Does the review imply the product should be judged by performance in a use context rather than by standalone quality?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Negation",
+        "Ordinal"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "Text"
+        ]
+      }
+    },
+    {
+      "id": "P77",
+      "nl": "Does the review imply the reviewer changed opinion after using the product recently?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Temporal"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "Text"
+        ]
+      }
+    },
+    {
+      "id": "P79",
+      "nl": "Does the review imply long-term loyalty or repeated purchasing behavior?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Temporal"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "Text"
+        ]
+      }
+    },
+    {
+      "id": "P82",
+      "nl": "Is the summary a short fragment while the review text is a complete explanatory sentence?",
+      "R": "low",
+      "D": "low",
+      "family": [
+        "Equality"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "Summary",
+          "Text"
+        ]
+      }
+    },
+    {
+      "id": "P83",
+      "nl": "Do the summary and review text refer to the same shopping stage?",
+      "R": "low",
+      "D": "low",
+      "family": [
+        "Equality"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "Summary",
+          "Text"
+        ]
+      }
+    },
+    {
+      "id": "P84",
+      "nl": "Does the summary mention a quantity of the product that is also discussed in the text?",
+      "R": "low",
+      "D": "high",
+      "family": [
+        "Ordinal"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "Summary",
+          "Text"
+        ]
+      }
+    },
+    {
+      "id": "P85",
+      "nl": "Does the summary mention a fixed time that the review text also describes?",
+      "R": "low",
+      "D": "high",
+      "family": [
+        "Temporal"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "Summary",
+          "Text"
+        ]
+      }
+    },
+    {
+      "id": "P86",
+      "nl": "Does the summary mention a product package that the text describes in more detail?",
+      "R": "low",
+      "D": "high",
+      "family": [
+        "Ordinal"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "Summary",
+          "Text"
+        ]
+      }
+    },
+    {
+      "id": "P87",
+      "nl": "Is the sentiment polarity of the summary the same as the sentiment polarity of the text?",
+      "R": "low",
+      "D": "low",
+      "family": [
+        "Equality"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "Summary",
+          "Text"
+        ]
+      }
+    },
+    {
+      "id": "P89",
+      "nl": "Does the text add a longer-term usage history not visible from the summary?",
+      "R": "low",
+      "D": "low",
+      "family": [
+        "Negation",
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "Summary",
+          "Text"
+        ]
+      }
+    },
+    {
+      "id": "P90",
+      "nl": "Does the summary mention size or amount and the text clarify whether it was too large, too small, enough, or insufficient?",
+      "R": "low",
+      "D": "high",
+      "family": [
+        "Ordinal"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "Summary",
+          "Text"
+        ]
+      }
+    },
+    {
+      "id": "P91",
+      "nl": "Does the summary fail to reflect an important limitation or caveat in the text?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Negation",
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "Summary",
+          "Text"
+        ]
+      }
+    },
+    {
+      "id": "P93",
+      "nl": "Does the summary's short label identify the same beneficiary that the review text discusses after interpretation?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Equality"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "Summary",
+          "Text"
+        ]
+      }
+    },
+    {
+      "id": "P94",
+      "nl": "Do the summary and text together form a coherent buyer-facing recommendation or warning?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "Summary",
+          "Text"
+        ]
+      }
+    },
+    {
+      "id": "P95",
+      "nl": "Does the combined summary and text imply stronger praise than the summary alone suggests?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Ordinal"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "Summary",
+          "Text"
+        ]
+      }
+    }
+  ]
+}

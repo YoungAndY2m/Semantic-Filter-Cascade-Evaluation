@@ -1,0 +1,132 @@
+{
+  "cases": [
+    {
+      "case_id": "AND__gemma__amazon",
+      "logic": "and",
+      "model": "gemma",
+      "dataset": "amazon",
+      "matrix": "../../../producer/example/LM_producer/clean_frozen/amazon_row_all_frozen/vllm/gemma/label_matrix.csv",
+      "cost": "../../outputs/full/AND/vllm/gemma/amazon_row_all_frozen/frozen_cost_vector.csv"
+    },
+    {
+      "case_id": "AND__gemma__movie",
+      "logic": "and",
+      "model": "gemma",
+      "dataset": "movie",
+      "matrix": "../../../producer/example/LM_producer/clean_frozen/movie_row_all_frozen/vllm/gemma/label_matrix.csv",
+      "cost": "../../outputs/full/AND/vllm/gemma/movie_row_all_frozen/frozen_cost_vector.csv"
+    },
+    {
+      "case_id": "AND__llama__amazon",
+      "logic": "and",
+      "model": "llama",
+      "dataset": "amazon",
+      "matrix": "../../../producer/example/LM_producer/clean_frozen/amazon_row_all_frozen/vllm/llama/label_matrix.csv",
+      "cost": "../../outputs/full/AND/vllm/llama/amazon_row_all_frozen/frozen_cost_vector.csv"
+    },
+    {
+      "case_id": "AND__llama__movie",
+      "logic": "and",
+      "model": "llama",
+      "dataset": "movie",
+      "matrix": "../../../producer/example/LM_producer/clean_frozen/movie_row_all_frozen/vllm/llama/label_matrix.csv",
+      "cost": "../../outputs/full/AND/vllm/llama/movie_row_all_frozen/frozen_cost_vector.csv"
+    },
+    {
+      "case_id": "AND__ministral__amazon",
+      "logic": "and",
+      "model": "ministral",
+      "dataset": "amazon",
+      "matrix": "../../../producer/example/LM_producer/clean_frozen/amazon_row_all_frozen/vllm/ministral/label_matrix.csv",
+      "cost": "../../outputs/full/AND/vllm/ministral/amazon_row_all_frozen/frozen_cost_vector.csv"
+    },
+    {
+      "case_id": "AND__ministral__movie",
+      "logic": "and",
+      "model": "ministral",
+      "dataset": "movie",
+      "matrix": "../../../producer/example/LM_producer/clean_frozen/movie_row_all_frozen/vllm/ministral/label_matrix.csv",
+      "cost": "../../outputs/full/AND/vllm/ministral/movie_row_all_frozen/frozen_cost_vector.csv"
+    },
+    {
+      "case_id": "AND__qwen__amazon",
+      "logic": "and",
+      "model": "qwen",
+      "dataset": "amazon",
+      "matrix": "../../../producer/example/LM_producer/clean_frozen/amazon_row_all_frozen/vllm/qwen/label_matrix.csv",
+      "cost": "../../outputs/full/AND/vllm/qwen/amazon_row_all_frozen/frozen_cost_vector.csv"
+    },
+    {
+      "case_id": "AND__qwen__movie",
+      "logic": "and",
+      "model": "qwen",
+      "dataset": "movie",
+      "matrix": "../../../producer/example/LM_producer/clean_frozen/movie_row_all_frozen/vllm/qwen/label_matrix.csv",
+      "cost": "../../outputs/full/AND/vllm/qwen/movie_row_all_frozen/frozen_cost_vector.csv"
+    },
+    {
+      "case_id": "OR__gemma__amazon",
+      "logic": "or",
+      "model": "gemma",
+      "dataset": "amazon",
+      "matrix": "../../../producer/example/LM_producer/clean_frozen/amazon_row_all_frozen/vllm/gemma/label_matrix.csv",
+      "cost": "../../outputs/full/OR/vllm/gemma/amazon_row_all_frozen/frozen_cost_vector.csv"
+    },
+    {
+      "case_id": "OR__gemma__movie",
+      "logic": "or",
+      "model": "gemma",
+      "dataset": "movie",
+      "matrix": "../../../producer/example/LM_producer/clean_frozen/movie_row_all_frozen/vllm/gemma/label_matrix.csv",
+      "cost": "../../outputs/full/OR/vllm/gemma/movie_row_all_frozen/frozen_cost_vector.csv"
+    },
+    {
+      "case_id": "OR__llama__amazon",
+      "logic": "or",
+      "model": "llama",
+      "dataset": "amazon",
+      "matrix": "../../../producer/example/LM_producer/clean_frozen/amazon_row_all_frozen/vllm/llama/label_matrix.csv",
+      "cost": "../../outputs/full/OR/vllm/llama/amazon_row_all_frozen/frozen_cost_vector.csv"
+    },
+    {
+      "case_id": "OR__llama__movie",
+      "logic": "or",
+      "model": "llama",
+      "dataset": "movie",
+      "matrix": "../../../producer/example/LM_producer/clean_frozen/movie_row_all_frozen/vllm/llama/label_matrix.csv",
+      "cost": "../../outputs/full/OR/vllm/llama/movie_row_all_frozen/frozen_cost_vector.csv"
+    },
+    {
+      "case_id": "OR__ministral__amazon",
+      "logic": "or",
+      "model": "ministral",
+      "dataset": "amazon",
+      "matrix": "../../../producer/example/LM_producer/clean_frozen/amazon_row_all_frozen/vllm/ministral/label_matrix.csv",
+      "cost": "../../outputs/full/OR/vllm/ministral/amazon_row_all_frozen/frozen_cost_vector.csv"
+    },
+    {
+      "case_id": "OR__ministral__movie",
+      "logic": "or",
+      "model": "ministral",
+      "dataset": "movie",
+      "matrix": "../../../producer/example/LM_producer/clean_frozen/movie_row_all_frozen/vllm/ministral/label_matrix.csv",
+      "cost": "../../outputs/full/OR/vllm/ministral/movie_row_all_frozen/frozen_cost_vector.csv"
+    },
+    {
+      "case_id": "OR__qwen__amazon",
+      "logic": "or",
+      "model": "qwen",
+      "dataset": "amazon",
+      "matrix": "../../../producer/example/LM_producer/clean_frozen/amazon_row_all_frozen/vllm/qwen/label_matrix.csv",
+      "cost": "../../outputs/full/OR/vllm/qwen/amazon_row_all_frozen/frozen_cost_vector.csv"
+    },
+    {
+      "case_id": "OR__qwen__movie",
+      "logic": "or",
+      "model": "qwen",
+      "dataset": "movie",
+      "matrix": "../../../producer/example/LM_producer/clean_frozen/movie_row_all_frozen/vllm/qwen/label_matrix.csv",
+      "cost": "../../outputs/full/OR/vllm/qwen/movie_row_all_frozen/frozen_cost_vector.csv"
+    }
+  ]
+}

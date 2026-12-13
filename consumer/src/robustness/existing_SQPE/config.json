@@ -1,0 +1,17 @@
+{
+  "inventory": "../../../config/evaluation/inventory.json",
+  "protocol": "../../../config/evaluation/x0_protocol.json",
+  "cascade_profile_root": "../../../outputs/k-scan/full6",
+  "predicates": {
+    "amazon": "../../../../producer/predicates/amazon_frozen.json",
+    "movie": "../../../../producer/predicates/movie_frozen.json"
+  },
+  "output_root": "../../../outputs/robustness/existing_SQPE",
+  "cascade_sizes": [2, 3, 4, 5, 6, 7, 8, 9, 10],
+  "max_cascades_per_k": 20,
+  "cascade_seed": 42,
+  "pz": {
+    "models": {"qwen": "Qwen/Qwen2.5-7B-Instruct"},
+    "api_base": "http://localhost:8000/v1"
+  }
+}

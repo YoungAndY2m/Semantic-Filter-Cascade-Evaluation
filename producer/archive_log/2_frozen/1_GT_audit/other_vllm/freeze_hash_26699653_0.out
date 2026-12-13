@@ -1,0 +1,6 @@
+[4_freeze] dataset=movie substrate=vllm_gemma out_dir=/data/gpfs/projects/punim3020/LM_producer/outputs/clean_frozen/movie_row_all_frozen/vllm/gemma predicates=/data/gpfs/projects/punim3020/LM_producer/predicates/movie_frozen.json
+[freeze] out_dir=/data/gpfs/projects/punim3020/LM_producer/outputs/clean_frozen/movie_row_all_frozen/vllm/gemma
+[freeze] parse_failures=8 empty_matrix_cells=0 n_rows=1352220
+[freeze] predicate_nl_sha256=ca90b6432d05e72380a83a6d7780c88ed77f4cec793490d1761014ae06588481
+[freeze] label_matrix_sha256=940f3ca651d97e52a54266f38f2b9c41c30a1539d02eaedabc86eb2d0cccc08f
+[freeze] wrote -> /data/gpfs/projects/punim3020/LM_producer/outputs/clean_frozen/movie_row_all_frozen/vllm/gemma/freeze.json

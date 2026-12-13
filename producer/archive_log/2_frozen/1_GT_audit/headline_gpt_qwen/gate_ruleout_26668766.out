@@ -1,0 +1,20 @@
+[3_3_freeze_gate] conda run --no-capture-output -n LM_producer python /data/gpfs/projects/punim3020/LM_producer/outputs/3_freeze_gate.py --cross-csv outputs/clean_frozen/sigma_cross_substrate.csv --sigma-report outputs/clean_frozen/sigma_report.csv --out outputs/clean_frozen/sigma_freeze_rule_out.csv --predicates-suffix _frozen
+
+wrote outputs/clean_frozen/sigma_freeze_rule_out.csv  (80 predicates)
+
+[amazon] KEEP 40 / RULE_OUT 0  (of 40)
+    flag[guided-light      ]   3 (KEPT): P79, P90, P94
+    flag[gpt-only-extreme  ]   3 (KEPT): P87, P91, P94
+    flag[sigma-disagreement]   2 (KEPT): P59, P89
+    KEEP pool (40): P1, P2, P3, P5, P7, P8, P9, P10, P12, P13, P14, P18, P28, P33, P37, P39, P48, P57, P59, P63, P64, P67, P70, P73, P74, P76, P77, P79, P82, P83, P84, P85, P86, P87, P89, P90, P91, P93, P94, P95
+    KEEP RxD distribution: [R-low x D-low] 18  [R-low x D-high] 7  [R-heavy x D-low] 15  [R-heavy x D-high] 0
+
+[movie] KEEP 40 / RULE_OUT 0  (of 40)
+    flag[sigma-disagreement]   5 (KEPT): P7, P31, P53, P68, P74
+    flag[gpt-only-extreme  ]   4 (KEPT): P23, P54, P76, P89
+    flag[guided-light      ]   3 (KEPT): P10, P32, P99
+    KEEP pool (40): P1, P2, P3, P4, P5, P7, P8, P10, P12, P14, P15, P21, P23, P25, P28, P29, P30, P31, P32, P44, P45, P46, P50, P53, P54, P55, P59, P68, P74, P75, P76, P79, P80, P89, P91, P92, P93, P95, P99, P100
+    KEEP RxD distribution: [R-low x D-low] 8  [R-low x D-high] 6  [R-heavy x D-low] 17  [R-heavy x D-high] 9
+
+[freeze-gate] 80 predicates, 80 KEEP, 0 RULE_OUT; verdict cross-check mismatches: 0
+[freeze-gate] NOTE: KEEP = freezable pool only. The 20-40 freeze set is still a human pick for family-correlated + orthogonal coverage, not a σ ranking.

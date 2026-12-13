@@ -1,0 +1,77 @@
+[framework]
+name = "DSR"
+active_components = ["producer", "consumer"]
+
+[producer.general]
+seed = 42
+candidate_predicates_per_dataset = 100
+frozen_predicates_per_dataset = 40
+
+[producer.paths]
+root = "producer"
+dataset_dir = "producer/dataset"
+predicates_dir = "producer/predicates"
+metadata_dir = "producer/metadata"
+outputs_dir = "producer/outputs"
+prompt_json = "producer/metadata/prompt.json"
+taxonomy_json = "producer/metadata/predicate_taxonomy.json"
+env_file = ".env"
+
+[producer.screening.diversity]
+embedding_model = "Qwen/Qwen3-Embedding-0.6B"
+output_dir = "producer/example/embedding"
+cosine_review_threshold = 0.8
+manual_review_required = true
+
+[producer.screening.annotation]
+schemes = ["RxD", "SemCEB"]
+assign_before_label_correlation = true
+
+[producer.screening.selectivity]
+lower_bound = 0.02
+upper_bound = 0.98
+reject_degenerate = true
+reject_unparseable = true
+reject_guided_dominated = true
+
+[producer.screening.manual_gates]
+answerable_from_text = true
+genuinely_semantic = true
+domain_fit = true
+
+[producer.casting.openai]
+model = "gpt-5.4-nano"
+screen_rows = 10000
+frozen_rows = 100000
+batch_shard_size = 50000
+max_inflight = 8
+poll_interval_seconds = 60
+
+[producer.casting.vllm]
+headline_model = "Qwen/Qwen2.5-7B-Instruct"
+screen_rows = 100000
+batch_size = 256
+max_model_len = 8192
+gpu_memory_utilization = 0.9
+dtype = "auto"
+
+[producer.freeze]
+hash_algorithm = "sha256"
+require_complete_matrix = true
+
+[producer.datasets.amazon]
+candidate_predicates = "producer/predicates/amazon.json"
+candidate_predicates_csv = "producer/predicates/amazon.csv"
+frozen_predicates = "producer/predicates/amazon_frozen.json"
+
+[producer.datasets.movie]
+candidate_predicates = "producer/predicates/movie.json"
+candidate_predicates_csv = "producer/predicates/movie.csv"
+frozen_predicates = "producer/predicates/movie_frozen.json"
+
+# Consumer code does not read this table; its parameters are script defaults,
+# environment variables, and consumer/config/evaluation/*.json. The table must
+# exist because "consumer" is listed in [framework].active_components.
+[consumer]
+enabled = true
+root = "consumer"

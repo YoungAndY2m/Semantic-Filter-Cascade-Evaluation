@@ -1,0 +1,73 @@
+SEED=42
+SCALE_FACTORS=('1k', '5k', '10k', '20k', '50k', '100k', 'all')
+METHODS=('cluster', 'row')
+[Amazon] cluster 1k: items=1000 rows=6468 output=/data/gpfs/projects/punim3020/LM_producer/dataset/amazon/cluster/sample_1k.csv
+[Amazon] cluster 1k: item_ids_sha256=332ce06cee25e19124a0f018910fc998657de75fb3ce5e3c7c5911426dd7c7ed
+[Amazon] cluster 1k: row_ids_sha256=2bfaf4e64707afa85dc70b4a8786ec5001f9441254f972aacceebeb2e60f6547
+[Amazon] cluster 5k: items=5000 rows=32675 output=/data/gpfs/projects/punim3020/LM_producer/dataset/amazon/cluster/sample_5k.csv
+[Amazon] cluster 5k: item_ids_sha256=d3c74c3785f1b82b526e23ded4d1ec42b320a4616b52202f11419ed27e228917
+[Amazon] cluster 5k: row_ids_sha256=a33497861a114a588a73683c7905c2da895a21c4903d0cc16e4677e3942fdef4
+[Amazon] cluster 10k: items=10000 rows=60135 output=/data/gpfs/projects/punim3020/LM_producer/dataset/amazon/cluster/sample_10k.csv
+[Amazon] cluster 10k: item_ids_sha256=638dd1f9fc03ea6dd16ff3e01406ad9a04025f66f9c8244f3ae697154c0862c6
+[Amazon] cluster 10k: row_ids_sha256=0ea82a5139b03bc397d716840a34088adb56bd185a53d67430d2ea4110a811ff
+[Amazon] cluster 20k: items=20000 rows=117100 output=/data/gpfs/projects/punim3020/LM_producer/dataset/amazon/cluster/sample_20k.csv
+[Amazon] cluster 20k: item_ids_sha256=0d94a3adde21bd5d5f50b7ce0fdb46ed0261563c580920377fa4fbfcc9596035
+[Amazon] cluster 20k: row_ids_sha256=aa5387b7d83b691663cdefe4bf0d41155602fe7c3a1d6704c9d827b3b4ded68a
+[Amazon] cluster 50k: items=50000 rows=290865 output=/data/gpfs/projects/punim3020/LM_producer/dataset/amazon/cluster/sample_50k.csv
+[Amazon] cluster 50k: item_ids_sha256=aa61a7108d0c7e56067a841bc56fe755aba7f4ff50dc98357eda45a5f87ab69c
+[Amazon] cluster 50k: row_ids_sha256=ef8d447f4de453ae5ca81eb54331d9e6486e84d0db27c46fe3306da656e0ad5c
+[Amazon] cluster 100k: items=67502 rows=393183 output=/data/gpfs/projects/punim3020/LM_producer/dataset/amazon/cluster/sample_100k.csv
+[Amazon] cluster 100k: item_ids_sha256=7e0d3ccf7cdd6d7daafe2a3c3c5c333ea07c82a8ae0e80206bec42cdf21ba8a2
+[Amazon] cluster 100k: row_ids_sha256=b3ffc5b54df9a0419b8a1deb85f3ba6f76bcb04e13bd2848140dffbe8d8d25fd
+[Amazon] cluster all: items=67502 rows=393183 output=/data/gpfs/projects/punim3020/LM_producer/dataset/amazon/cluster/sample_all.csv
+[Amazon] cluster all: item_ids_sha256=7e0d3ccf7cdd6d7daafe2a3c3c5c333ea07c82a8ae0e80206bec42cdf21ba8a2
+[Amazon] cluster all: row_ids_sha256=b3ffc5b54df9a0419b8a1deb85f3ba6f76bcb04e13bd2848140dffbe8d8d25fd
+[Movie] cluster 1k: items=1000 rows=20022 output=/data/gpfs/projects/punim3020/LM_producer/dataset/movie/cluster/sample_1k.csv
+[Movie] cluster 1k: item_ids_sha256=2386e3967a32bc5219defc0eabd617978fa9b7de6ebff028b7bedf1854a01cc6
+[Movie] cluster 1k: row_ids_sha256=3ea43cbf69e27dbcecda6d7da68e4b5b570fe210e3df5091b401256a622eb21f
+[Movie] cluster 5k: items=5000 rows=97102 output=/data/gpfs/projects/punim3020/LM_producer/dataset/movie/cluster/sample_5k.csv
+[Movie] cluster 5k: item_ids_sha256=ec0874fa6e173e33f7d4bfc192c099a2329ae4382f3e7a759451b6cb573775c4
+[Movie] cluster 5k: row_ids_sha256=7c1e6ee273a8b53de047f09fb2f41d002f4ba2dd474e6fdd0f51eb69662dc053
+[Movie] cluster 10k: items=10000 rows=196273 output=/data/gpfs/projects/punim3020/LM_producer/dataset/movie/cluster/sample_10k.csv
+[Movie] cluster 10k: item_ids_sha256=84f721f4ffb71c93e0895f68db6c76939e0ac07615e3a7f7d02d0bdefe481367
+[Movie] cluster 10k: row_ids_sha256=05af73e0317daa5d8b3c053a54b1b52a3930b2688770e6c71cbc62473d33fe4f
+[Movie] cluster 20k: items=20000 rows=395562 output=/data/gpfs/projects/punim3020/LM_producer/dataset/movie/cluster/sample_20k.csv
+[Movie] cluster 20k: item_ids_sha256=d63d4144eeadd22224ebcf60fed217089534c71189ff67caa2f7ca9a10131342
+[Movie] cluster 20k: row_ids_sha256=094260a43de68657147bf66f8708fe35664b8fc4f3c9b21d1f79ac47caa22691
+[Movie] cluster 50k: items=50000 rows=1003227 output=/data/gpfs/projects/punim3020/LM_producer/dataset/movie/cluster/sample_50k.csv
+[Movie] cluster 50k: item_ids_sha256=6e8688b2000aa55f389a50c1c2ab632c507823564705baf028402ea18bd4dde2
+[Movie] cluster 50k: row_ids_sha256=cf7a1132862d28622d79ac7234059b6a8a9fa923b995c0c7f11507a86d89f361
+[Movie] cluster 100k: items=67277 rows=1352220 output=/data/gpfs/projects/punim3020/LM_producer/dataset/movie/cluster/sample_100k.csv
+[Movie] cluster 100k: item_ids_sha256=756828242c26ced142fb9d6a1cb3b7a5fd8f04698429442888606c3b1898de97
+[Movie] cluster 100k: row_ids_sha256=d7ddadfa561e4a767e3a4e0b37776356cfb444c22b52bf3bedeab4002649b9c9
+[Movie] cluster all: items=67277 rows=1352220 output=/data/gpfs/projects/punim3020/LM_producer/dataset/movie/cluster/sample_all.csv
+[Movie] cluster all: item_ids_sha256=756828242c26ced142fb9d6a1cb3b7a5fd8f04698429442888606c3b1898de97
+[Movie] cluster all: row_ids_sha256=d7ddadfa561e4a767e3a4e0b37776356cfb444c22b52bf3bedeab4002649b9c9
+[Amazon] row 1k: rows=1000 output=/data/gpfs/projects/punim3020/LM_producer/dataset/amazon/row/sample_1k.csv
+[Amazon] row 1k: row_ids_sha256=84e41697d88d969f14f99d7817f7113e710e7e274c98a6adba0c18c70c8a7cb1
+[Amazon] row 5k: rows=5000 output=/data/gpfs/projects/punim3020/LM_producer/dataset/amazon/row/sample_5k.csv
+[Amazon] row 5k: row_ids_sha256=f4a0f5ca9b7346b8e1a28c18e2269780bf2a83905935bae3c48aaa949c78d437
+[Amazon] row 10k: rows=10000 output=/data/gpfs/projects/punim3020/LM_producer/dataset/amazon/row/sample_10k.csv
+[Amazon] row 10k: row_ids_sha256=f333c7f22c9b9b32a243e65e8b1d75060de9d22e3114af13d9448d2c78a0fd3f
+[Amazon] row 20k: rows=20000 output=/data/gpfs/projects/punim3020/LM_producer/dataset/amazon/row/sample_20k.csv
+[Amazon] row 20k: row_ids_sha256=f93241d4866296e473c9e7e57c9f05c1d5d2d5eb76d122c5d0f893a8c31796d1
+[Amazon] row 50k: rows=50000 output=/data/gpfs/projects/punim3020/LM_producer/dataset/amazon/row/sample_50k.csv
+[Amazon] row 50k: row_ids_sha256=b87bf6387bd5b38c7f36ff9bfd706af81d721a1edd8234d30064b8928778838f
+[Amazon] row 100k: rows=100000 output=/data/gpfs/projects/punim3020/LM_producer/dataset/amazon/row/sample_100k.csv
+[Amazon] row 100k: row_ids_sha256=56d1f332b0eec573049b9c9ebf8b913fc23dc84e08cad7978eeb65ee3cdb3c6d
+[Amazon] row all: rows=393183 output=/data/gpfs/projects/punim3020/LM_producer/dataset/amazon/row/sample_all.csv
+[Amazon] row all: row_ids_sha256=32ac41d5e6c25e0bc98f44d27986c106bbc4c2aeeed5cdd6343f94a65eaae42b
+[Movie] row 1k: rows=1000 output=/data/gpfs/projects/punim3020/LM_producer/dataset/movie/row/sample_1k.csv
+[Movie] row 1k: row_ids_sha256=7692440625ff9da7e4534b57a1eef81ad62d58a4fed4b7533342017144ebc62e
+[Movie] row 5k: rows=5000 output=/data/gpfs/projects/punim3020/LM_producer/dataset/movie/row/sample_5k.csv
+[Movie] row 5k: row_ids_sha256=2924bc54f13544730003dc62550180efbf6d8afd4832e1a205b71913adadc895
+[Movie] row 10k: rows=10000 output=/data/gpfs/projects/punim3020/LM_producer/dataset/movie/row/sample_10k.csv
+[Movie] row 10k: row_ids_sha256=b450e0d8d4f715ffa98183c5edf743e0fd7515fca5ac8e2eb36c052db4f53ecb
+[Movie] row 20k: rows=20000 output=/data/gpfs/projects/punim3020/LM_producer/dataset/movie/row/sample_20k.csv
+[Movie] row 20k: row_ids_sha256=9272fa94d8eee70de1789d6fdf0259fcf1fba0acf841e4119a17dcc07aa55c9e
+[Movie] row 50k: rows=50000 output=/data/gpfs/projects/punim3020/LM_producer/dataset/movie/row/sample_50k.csv
+[Movie] row 50k: row_ids_sha256=12d7bbf8f18acd578cb97dd7905973fc49a926fc1218c4a6d972c0b63a7a8fde
+[Movie] row 100k: rows=100000 output=/data/gpfs/projects/punim3020/LM_producer/dataset/movie/row/sample_100k.csv
+[Movie] row 100k: row_ids_sha256=3b2396068f0b6d0faa387c41490c5a7954aac3609a7ce316bdbc84366d354b71
+[Movie] row all: rows=1352220 output=/data/gpfs/projects/punim3020/LM_producer/dataset/movie/row/sample_all.csv
+[Movie] row all: row_ids_sha256=272fd09d7d0dc5ad21c929b7909d1e6cea1a9056fac2c7b7bfa35b38d86ae85f

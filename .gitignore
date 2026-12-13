@@ -1,0 +1,49 @@
+# Credentials: copy .env.example to .env.
+.env
+.env.*
+!.env.example
+
+# Framework-local environments and caches (common_env.sh, slurm wrappers).
+.conda/
+.conda_env/
+.conda_pkgs/
+.cache/
+.tmp/
+.python-userbase/
+.venv/
+
+# Python, Jupyter, and test byproducts.
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Datasets, staged inputs, and generated outputs (distributed separately).
+producer/dataset/
+producer/example/
+producer/outputs/*
+!producer/outputs/*.py
+consumer/outputs/
+*.parquet
+logs/
+*.log
+
+# Release archives.
+*.tar
+*.tar.gz
+*.tgz
+*.tar.xz
+*.tar.zst
+*.zip
+*.7z
+
+# Upstream Palimpzest test fixtures (not vendored).
+consumer/src/robustness/existing_SQPE/palimpzest/tests/pytest/data/
+
+# Editor and OS files.
+.vscode/
+.idea/
+.DS_Store

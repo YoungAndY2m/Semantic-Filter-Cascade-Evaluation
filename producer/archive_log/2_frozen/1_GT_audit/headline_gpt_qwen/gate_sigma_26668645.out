@@ -1,0 +1,192 @@
+[3_2_sigma_gate] conda run --no-capture-output -n LM_producer python /data/gpfs/projects/punim3020/LM_producer/outputs/2_sigma_gate.py --dirs outputs/clean_frozen/movie_row_all_frozen/vllm/qwen outputs/clean_frozen/amazon_row_all_frozen/vllm/qwen outputs/clean_frozen/movie_row_100K_frozen/llm outputs/clean_frozen/amazon_row_100K_frozen/llm --fail-on none --cross-csv outputs/clean_frozen/sigma_cross_substrate.csv --root outputs/clean_frozen --out outputs/clean_frozen/sigma_report.csv
+[sigma] movie_row_all_frozen/vllm/qwen ...
+[sigma] amazon_row_all_frozen/vllm/qwen ...
+[sigma] movie_row_100K_frozen/llm ...
+[sigma] amazon_row_100K_frozen/llm ...
+
+wrote outputs/clean_frozen/sigma_report.csv  (160 (run,predicate) rows)
+
+  [OK   ] movie_row_all_frozen/vllm/qwen  P1  OK
+  [OK   ] movie_row_all_frozen/vllm/qwen  P2  OK
+  [OK   ] movie_row_all_frozen/vllm/qwen  P3  OK
+  [OK   ] movie_row_all_frozen/vllm/qwen  P4  OK
+  [OK   ] movie_row_all_frozen/vllm/qwen  P5  OK
+  [OK   ] movie_row_all_frozen/vllm/qwen  P7  OK
+  [OK   ] movie_row_all_frozen/vllm/qwen  P8  OK
+  [OK   ] movie_row_all_frozen/vllm/qwen  P10  OK
+  [OK   ] movie_row_all_frozen/vllm/qwen  P12  OK
+  [OK   ] movie_row_all_frozen/vllm/qwen  P14  OK
+  [OK   ] movie_row_all_frozen/vllm/qwen  P15  OK
+  [OK   ] movie_row_all_frozen/vllm/qwen  P21  OK
+  [OK   ] movie_row_all_frozen/vllm/qwen  P23  OK
+  [OK   ] movie_row_all_frozen/vllm/qwen  P25  OK
+  [OK   ] movie_row_all_frozen/vllm/qwen  P28  OK
+  [OK   ] movie_row_all_frozen/vllm/qwen  P29  OK
+  [OK   ] movie_row_all_frozen/vllm/qwen  P30  OK
+  [OK   ] movie_row_all_frozen/vllm/qwen  P31  OK
+  [OK   ] movie_row_all_frozen/vllm/qwen  P32  OK
+  [OK   ] movie_row_all_frozen/vllm/qwen  P44  OK
+  [OK   ] movie_row_all_frozen/vllm/qwen  P45  OK
+  [OK   ] movie_row_all_frozen/vllm/qwen  P46  OK
+  [OK   ] movie_row_all_frozen/vllm/qwen  P50  OK
+  [OK   ] movie_row_all_frozen/vllm/qwen  P53  OK
+  [OK   ] movie_row_all_frozen/vllm/qwen  P54  OK
+  [OK   ] movie_row_all_frozen/vllm/qwen  P55  OK
+  [OK   ] movie_row_all_frozen/vllm/qwen  P59  OK
+  [OK   ] movie_row_all_frozen/vllm/qwen  P68  OK
+  [OK   ] movie_row_all_frozen/vllm/qwen  P74  OK
+  [OK   ] movie_row_all_frozen/vllm/qwen  P75  OK
+  [OK   ] movie_row_all_frozen/vllm/qwen  P76  OK
+  [OK   ] movie_row_all_frozen/vllm/qwen  P79  OK
+  [OK   ] movie_row_all_frozen/vllm/qwen  P80  OK
+  [OK   ] movie_row_all_frozen/vllm/qwen  P89  OK
+  [OK   ] movie_row_all_frozen/vllm/qwen  P91  OK
+  [OK   ] movie_row_all_frozen/vllm/qwen  P92  OK
+  [OK   ] movie_row_all_frozen/vllm/qwen  P93  OK
+  [OK   ] movie_row_all_frozen/vllm/qwen  P95  OK
+  [OK   ] movie_row_all_frozen/vllm/qwen  P99  OK
+  [OK   ] movie_row_all_frozen/vllm/qwen  P100  OK
+  [OK   ] amazon_row_all_frozen/vllm/qwen  P1  OK
+  [OK   ] amazon_row_all_frozen/vllm/qwen  P2  OK
+  [OK   ] amazon_row_all_frozen/vllm/qwen  P3  OK
+  [OK   ] amazon_row_all_frozen/vllm/qwen  P5  OK
+  [OK   ] amazon_row_all_frozen/vllm/qwen  P7  OK
+  [OK   ] amazon_row_all_frozen/vllm/qwen  P8  OK
+  [OK   ] amazon_row_all_frozen/vllm/qwen  P9  OK
+  [OK   ] amazon_row_all_frozen/vllm/qwen  P10  OK
+  [OK   ] amazon_row_all_frozen/vllm/qwen  P12  OK
+  [OK   ] amazon_row_all_frozen/vllm/qwen  P13  OK
+  [OK   ] amazon_row_all_frozen/vllm/qwen  P14  OK
+  [OK   ] amazon_row_all_frozen/vllm/qwen  P18  OK
+  [OK   ] amazon_row_all_frozen/vllm/qwen  P28  OK
+  [OK   ] amazon_row_all_frozen/vllm/qwen  P33  OK
+  [OK   ] amazon_row_all_frozen/vllm/qwen  P37  OK
+  [OK   ] amazon_row_all_frozen/vllm/qwen  P39  OK
+  [OK   ] amazon_row_all_frozen/vllm/qwen  P48  OK
+  [OK   ] amazon_row_all_frozen/vllm/qwen  P57  OK
+  [OK   ] amazon_row_all_frozen/vllm/qwen  P59  OK
+  [OK   ] amazon_row_all_frozen/vllm/qwen  P63  OK
+  [OK   ] amazon_row_all_frozen/vllm/qwen  P64  OK
+  [OK   ] amazon_row_all_frozen/vllm/qwen  P67  OK
+  [OK   ] amazon_row_all_frozen/vllm/qwen  P70  OK
+  [OK   ] amazon_row_all_frozen/vllm/qwen  P73  OK
+  [OK   ] amazon_row_all_frozen/vllm/qwen  P74  OK
+  [OK   ] amazon_row_all_frozen/vllm/qwen  P76  OK
+  [OK   ] amazon_row_all_frozen/vllm/qwen  P77  OK
+  [OK   ] amazon_row_all_frozen/vllm/qwen  P79  OK
+  [OK   ] amazon_row_all_frozen/vllm/qwen  P82  OK
+  [OK   ] amazon_row_all_frozen/vllm/qwen  P83  OK
+  [OK   ] amazon_row_all_frozen/vllm/qwen  P84  OK
+  [OK   ] amazon_row_all_frozen/vllm/qwen  P85  OK
+  [OK   ] amazon_row_all_frozen/vllm/qwen  P86  OK
+  [OK   ] amazon_row_all_frozen/vllm/qwen  P87  OK
+  [OK   ] amazon_row_all_frozen/vllm/qwen  P89  OK
+  [OK   ] amazon_row_all_frozen/vllm/qwen  P90  OK
+  [OK   ] amazon_row_all_frozen/vllm/qwen  P91  OK
+  [OK   ] amazon_row_all_frozen/vllm/qwen  P93  OK
+  [OK   ] amazon_row_all_frozen/vllm/qwen  P94  OK
+  [OK   ] amazon_row_all_frozen/vllm/qwen  P95  OK
+  [OK   ] movie_row_100K_frozen/llm  P1  OK
+  [OK   ] movie_row_100K_frozen/llm  P2  OK
+  [OK   ] movie_row_100K_frozen/llm  P3  OK
+  [OK   ] movie_row_100K_frozen/llm  P4  OK
+  [OK   ] movie_row_100K_frozen/llm  P5  OK
+  [OK   ] movie_row_100K_frozen/llm  P7  OK
+  [OK   ] movie_row_100K_frozen/llm  P8  OK
+  [OK   ] movie_row_100K_frozen/llm  P10  OK
+  [OK   ] movie_row_100K_frozen/llm  P12  OK
+  [OK   ] movie_row_100K_frozen/llm  P14  OK
+  [OK   ] movie_row_100K_frozen/llm  P15  OK
+  [OK   ] movie_row_100K_frozen/llm  P21  OK
+  [WARN ] movie_row_100K_frozen/llm  P23  EXTREME
+  [OK   ] movie_row_100K_frozen/llm  P25  OK
+  [OK   ] movie_row_100K_frozen/llm  P28  OK
+  [OK   ] movie_row_100K_frozen/llm  P29  OK
+  [OK   ] movie_row_100K_frozen/llm  P30  OK
+  [OK   ] movie_row_100K_frozen/llm  P31  OK
+  [OK   ] movie_row_100K_frozen/llm  P32  OK
+  [OK   ] movie_row_100K_frozen/llm  P44  OK
+  [OK   ] movie_row_100K_frozen/llm  P45  OK
+  [OK   ] movie_row_100K_frozen/llm  P46  OK
+  [OK   ] movie_row_100K_frozen/llm  P50  OK
+  [OK   ] movie_row_100K_frozen/llm  P53  OK
+  [WARN ] movie_row_100K_frozen/llm  P54  EXTREME
+  [OK   ] movie_row_100K_frozen/llm  P55  OK
+  [OK   ] movie_row_100K_frozen/llm  P59  OK
+  [OK   ] movie_row_100K_frozen/llm  P68  OK
+  [OK   ] movie_row_100K_frozen/llm  P74  OK
+  [OK   ] movie_row_100K_frozen/llm  P75  OK
+  [WARN ] movie_row_100K_frozen/llm  P76  EXTREME
+  [OK   ] movie_row_100K_frozen/llm  P79  OK
+  [OK   ] movie_row_100K_frozen/llm  P80  OK
+  [WARN ] movie_row_100K_frozen/llm  P89  EXTREME
+  [OK   ] movie_row_100K_frozen/llm  P91  OK
+  [OK   ] movie_row_100K_frozen/llm  P92  OK
+  [OK   ] movie_row_100K_frozen/llm  P93  OK
+  [OK   ] movie_row_100K_frozen/llm  P95  OK
+  [OK   ] movie_row_100K_frozen/llm  P99  OK
+  [OK   ] movie_row_100K_frozen/llm  P100  OK
+  [OK   ] amazon_row_100K_frozen/llm  P1  OK
+  [OK   ] amazon_row_100K_frozen/llm  P2  OK
+  [OK   ] amazon_row_100K_frozen/llm  P3  OK
+  [OK   ] amazon_row_100K_frozen/llm  P5  OK
+  [OK   ] amazon_row_100K_frozen/llm  P7  OK
+  [OK   ] amazon_row_100K_frozen/llm  P8  OK
+  [OK   ] amazon_row_100K_frozen/llm  P9  OK
+  [OK   ] amazon_row_100K_frozen/llm  P10  OK
+  [OK   ] amazon_row_100K_frozen/llm  P12  OK
+  [OK   ] amazon_row_100K_frozen/llm  P13  OK
+  [OK   ] amazon_row_100K_frozen/llm  P14  OK
+  [OK   ] amazon_row_100K_frozen/llm  P18  OK
+  [OK   ] amazon_row_100K_frozen/llm  P28  OK
+  [OK   ] amazon_row_100K_frozen/llm  P33  OK
+  [OK   ] amazon_row_100K_frozen/llm  P37  OK
+  [OK   ] amazon_row_100K_frozen/llm  P39  OK
+  [OK   ] amazon_row_100K_frozen/llm  P48  OK
+  [OK   ] amazon_row_100K_frozen/llm  P57  OK
+  [OK   ] amazon_row_100K_frozen/llm  P59  OK
+  [OK   ] amazon_row_100K_frozen/llm  P63  OK
+  [OK   ] amazon_row_100K_frozen/llm  P64  OK
+  [OK   ] amazon_row_100K_frozen/llm  P67  OK
+  [OK   ] amazon_row_100K_frozen/llm  P70  OK
+  [OK   ] amazon_row_100K_frozen/llm  P73  OK
+  [OK   ] amazon_row_100K_frozen/llm  P74  OK
+  [OK   ] amazon_row_100K_frozen/llm  P76  OK
+  [OK   ] amazon_row_100K_frozen/llm  P77  OK
+  [OK   ] amazon_row_100K_frozen/llm  P79  OK
+  [OK   ] amazon_row_100K_frozen/llm  P82  OK
+  [OK   ] amazon_row_100K_frozen/llm  P83  OK
+  [OK   ] amazon_row_100K_frozen/llm  P84  OK
+  [OK   ] amazon_row_100K_frozen/llm  P85  OK
+  [OK   ] amazon_row_100K_frozen/llm  P86  OK
+  [WARN ] amazon_row_100K_frozen/llm  P87  EXTREME
+  [OK   ] amazon_row_100K_frozen/llm  P89  OK
+  [OK   ] amazon_row_100K_frozen/llm  P90  OK
+  [WARN ] amazon_row_100K_frozen/llm  P91  EXTREME
+  [OK   ] amazon_row_100K_frozen/llm  P93  OK
+  [WARN ] amazon_row_100K_frozen/llm  P94  EXTREME
+  [OK   ] amazon_row_100K_frozen/llm  P95  OK
+
+[sigma] cross-substrate (per dataset+predicate, ≥2 substrates):
+  amazon P59: vllm/qwen:0.632/OK, llm/gpt:0.224/OK  -- σ disagreement Δ=0.409 -> artifact suspect
+  amazon P87: vllm/qwen:0.627/OK, llm/gpt:0.996/EXTREME  -- σ disagreement Δ=0.369 -> artifact suspect
+  amazon P89: vllm/qwen:0.427/OK, llm/gpt:0.118/OK  -- σ disagreement Δ=0.309 -> artifact suspect
+  amazon P91: vllm/qwen:0.778/OK, llm/gpt:0.017/EXTREME  -- σ disagreement Δ=0.761 -> artifact suspect
+  movie P31: vllm/qwen:0.821/OK, llm/gpt:0.407/OK  -- σ disagreement Δ=0.414 -> artifact suspect
+  movie P53: vllm/qwen:0.399/OK, llm/gpt:0.968/OK  -- σ disagreement Δ=0.568 -> artifact suspect
+  movie P68: vllm/qwen:0.338/OK, llm/gpt:0.023/OK  -- σ disagreement Δ=0.315 -> artifact suspect
+  movie P7: vllm/qwen:0.528/OK, llm/gpt:0.162/OK  -- σ disagreement Δ=0.366 -> artifact suspect
+  movie P74: vllm/qwen:0.444/OK, llm/gpt:0.089/OK  -- σ disagreement Δ=0.355 -> artifact suspect
+
+wrote outputs/clean_frozen/sigma_cross_substrate.csv  (80 dataset×predicate pairs)
+  amazon:
+     35  agree-ok
+      3  artifact-suspect(one-extreme)
+      2  sigma-disagreement
+  movie:
+     31  agree-ok
+      5  sigma-disagreement
+      4  artifact-suspect(one-extreme)
+
+[sigma] 4 run(s), 160 predicate-columns: 0 ERROR, 7 WARN, 153 OK  (fail-on=none)
+[sigma] NOTE: σ alone does NOT pick freeze predicates — also require non-degeneracy across substrates AND correlated+orthogonal coverage. Pass 1_audit.py first.

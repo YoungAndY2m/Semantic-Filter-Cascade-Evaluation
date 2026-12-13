@@ -1,0 +1,1575 @@
+{
+  "scenario": "movie",
+  "dataset": "SemBench movie reviews (rotten_tomatoes_movie_reviews.csv; semantic predicates over id and reviewText)",
+  "predicates": [
+    {
+      "id": "P1",
+      "nl": "Is this review POSITIVE about the film?",
+      "R": "low",
+      "D": "low",
+      "family": [
+        "Equality"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P2",
+      "nl": "Does this review contain at least one judgmental adjective (good/bad/great/terrible/brilliant/awful/etc.)?",
+      "R": "low",
+      "D": "low",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P3",
+      "nl": "Does this review mention an actor's first name or last name?",
+      "R": "low",
+      "D": "high",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P4",
+      "nl": "Does this review explicitly name the film's director?",
+      "R": "low",
+      "D": "high",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P5",
+      "nl": "Does this review express mixed feelings (both praise and criticism)?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Equality",
+        "Negation"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P6",
+      "nl": "Is this review purely descriptive of plot/content with NO value judgment?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Equality",
+        "Negation"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P7",
+      "nl": "Does this review use sarcasm or irony?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Equality",
+        "Negation"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P8",
+      "nl": "Does this review compare the film to a different specific film (by name)?",
+      "R": "heavy",
+      "D": "high",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P9",
+      "nl": "Does the review mainly evaluate acting performances?",
+      "R": "low",
+      "D": "low",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P10",
+      "nl": "Does the review say the director did a good job?",
+      "R": "low",
+      "D": "low",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P11",
+      "nl": "Does the review simply describe the story without showing the reviewer's personal opinion?",
+      "R": "low",
+      "D": "low",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P12",
+      "nl": "Does the review say that the film is not worth watching?",
+      "R": "low",
+      "D": "low",
+      "family": [
+        "Equality"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P13",
+      "nl": "Does the review say the film fails despite having a promising idea or premise?",
+      "R": "low",
+      "D": "low",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P14",
+      "nl": "Does the review contrast the film's good parts with its bad parts?",
+      "R": "low",
+      "D": "low",
+      "family": [
+        "Negation"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P15",
+      "nl": "Does the review mention a lack of originality?",
+      "R": "low",
+      "D": "low",
+      "family": [
+        "Negation"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P16",
+      "nl": "Does the review mention a numeric rating, star count, grade, or score inside the review text?",
+      "R": "low",
+      "D": "low",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P17",
+      "nl": "Does the review mention a historical time?",
+      "R": "low",
+      "D": "low",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P18",
+      "nl": "Does the review describe the movie as an old story, nostalgic retelling, or stereotype?",
+      "R": "low",
+      "D": "low",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P19",
+      "nl": "Does the review mention pacing, speed, slowness, or running time?",
+      "R": "low",
+      "D": "low",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P20",
+      "nl": "Does the review say the story should continue with another episode?",
+      "R": "low",
+      "D": "low",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P21",
+      "nl": "Does the review mention a location?",
+      "R": "low",
+      "D": "low",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P22",
+      "nl": "Does the review say color or visual palette helps establish the scene or setting?",
+      "R": "low",
+      "D": "low",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P23",
+      "nl": "Is the original review text written mostly in a non-English language?",
+      "R": "low",
+      "D": "high",
+      "family": [
+        "Equality"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P24",
+      "nl": "Does the review include emoji or emoticon content?",
+      "R": "low",
+      "D": "high",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P25",
+      "nl": "Is the review written in an informal conversational style?",
+      "R": "low",
+      "D": "low",
+      "family": [
+        "Equality"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P26",
+      "nl": "Does the review imply the film is better than expected?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Ordinal"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P27",
+      "nl": "Does the review imply the film's marketing created a misleading expectation?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P28",
+      "nl": "Does the review express mixed feelings where praise and criticism are both important to the verdict?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Equality",
+        "Negation"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P29",
+      "nl": "Is the apparent praise in the review actually sarcastic or ironic?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Equality",
+        "Negation"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P30",
+      "nl": "Does the review damn the film with faint praise?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P31",
+      "nl": "Does the review express an emotional reaction after watching that motivated the reviewer to write the review?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P32",
+      "nl": "Does the review imply the film is boring?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Equality"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P33",
+      "nl": "Does the review imply the film is funny even if it does not explicitly call it a comedy?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Equality",
+        "Negation"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P34",
+      "nl": "Does the review imply the film is disturbing or unsettling?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Equality"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P35",
+      "nl": "Does the review imply the film is intellectually ambitious?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Equality"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P36",
+      "nl": "Does the review imply the film's virtues depend on tolerating its rough edges?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Negation"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P37",
+      "nl": "Does the review treat a specific content element, such as violence or sexual scenes, as the main reason the film is weaker?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Ordinal"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P38",
+      "nl": "Does the review say an actor elevates weak or ordinary writing?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Ordinal"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P39",
+      "nl": "Does the review identify poor role fit as a bigger problem than the screenplay?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Equality",
+        "Ordinal"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P40",
+      "nl": "Does the review trace changes in tempo between scenes and acts?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P41",
+      "nl": "Does the review imply the film improves after a weak beginning?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P42",
+      "nl": "Does the review mention that the reviewer's attitude changed after watching the movie?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P43",
+      "nl": "Does the review imply the film appeals to memories of childhood, youth, or earlier viewings?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Temporal"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P44",
+      "nl": "Does the review imply the film builds a vivid sense of place?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P45",
+      "nl": "Does the review imply the film's world feels underdeveloped?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P46",
+      "nl": "Does the review imply the action is easy to visualize from the description?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Equality"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P47",
+      "nl": "Does the review imply the film's scale is larger than its story can support?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Equality",
+        "Ordinal"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P48",
+      "nl": "Does the review criticize other reviewers' opinions?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Negation"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P49",
+      "nl": "Does the review use a rhetorical question to criticize the film?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Negation"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P50",
+      "nl": "Does the review rely on metaphorical or figurative language to make its judgment?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P51",
+      "nl": "Using id only as title context, does the review zoom in on a scene-level detail such as a shot?",
+      "R": "low",
+      "D": "high",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P52",
+      "nl": "Does the id look character-centered, and does the review discuss characterization?",
+      "R": "low",
+      "D": "high",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P53",
+      "nl": "Can the terminology used in review be matched back to id without suggesting a different film?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P54",
+      "nl": "Using id to spot series cues, does the review discuss sequel continuity such as a prior espisode?",
+      "R": "low",
+      "D": "high",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P55",
+      "nl": "Is a separate named film used as a comparison point rather than the title keyed by id?",
+      "R": "low",
+      "D": "high",
+      "family": [
+        "Equality",
+        "Ordinal"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P56",
+      "nl": "Does the review criticize the title wording itself rather than the movie story?",
+      "R": "low",
+      "D": "low",
+      "family": [
+        "Negation"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P57",
+      "nl": "Does the id suggest a sequel, and does the review mention sequel-related context?",
+      "R": "low",
+      "D": "high",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P58",
+      "nl": "Does the id suggest a return, and does the review discuss resurrecting an older story or character?",
+      "R": "low",
+      "D": "high",
+      "family": [
+        "Pattern",
+        "Temporal"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P59",
+      "nl": "Does id include a year-like suffix that the review treats as release context?",
+      "R": "low",
+      "D": "high",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P60",
+      "nl": "Does the id suggest a real-world location, and does the review discuss local culture rather than generic scenery?",
+      "R": "low",
+      "D": "high",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P61",
+      "nl": "Does the id suggest a contained location such as a room, house, island, train, or station, and does the review discuss confined space?",
+      "R": "low",
+      "D": "high",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P62",
+      "nl": "Does the id suggest movement, and does the review discuss a journey through multiple spaces?",
+      "R": "low",
+      "D": "high",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P63",
+      "nl": "Does the review describe the movie identified by id as visually expansive or immersive?",
+      "R": "low",
+      "D": "low",
+      "family": [
+        "Equality"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P64",
+      "nl": "For the movie indicated by id, does the review suggest a different actor would have been better for the role?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Ordinal"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P65",
+      "nl": "For the movie indicated by id, does the review single out one craft element as especially disappointing?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Equality",
+        "Ordinal"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P66",
+      "nl": "Does the review rank this title near the top of its peer group?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Ordinal"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P67",
+      "nl": "Does the review make the film sound unusually forgettable within the kind of movie suggested by id?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Equality",
+        "Ordinal"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P68",
+      "nl": "Does the review use a title-derived word as a theme rather than merely naming the movie?",
+      "R": "heavy",
+      "D": "high",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P69",
+      "nl": "Does the review use the reviewed movie's title words from the id as part of a wordplay?",
+      "R": "heavy",
+      "D": "high",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P70",
+      "nl": "Does the id suggest animation, and does the review discuss animation appeal?",
+      "R": "low",
+      "D": "high",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P71",
+      "nl": "Does the id suggest horror or danger, and does the review discuss fear or threat?",
+      "R": "low",
+      "D": "high",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P72",
+      "nl": "Does the id suggest romance or love, and does the review discuss relationships?",
+      "R": "low",
+      "D": "high",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P73",
+      "nl": "Does the id suggest action or war, and does the review discuss physical conflict or action?",
+      "R": "low",
+      "D": "high",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P74",
+      "nl": "Do the words in id make the film sound like one genre while the review says it plays as another?",
+      "R": "heavy",
+      "D": "high",
+      "family": [
+        "Equality",
+        "Negation"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P75",
+      "nl": "Does the review say the film lacks the emotional payoff implied by title clues in id?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Equality",
+        "Negation"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P76",
+      "nl": "Does the review read the movie title as metaphorical misleading rather than literal?",
+      "R": "heavy",
+      "D": "high",
+      "family": [
+        "Equality",
+        "Negation"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P77",
+      "nl": "Does the review imply the film intentionally breaks genre rules suggested by its title?",
+      "R": "heavy",
+      "D": "high",
+      "family": [
+        "Equality",
+        "Negation"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P78",
+      "nl": "Does the review imply the film's title is more interesting than the film itself?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Equality",
+        "Ordinal"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P79",
+      "nl": "Does the review treat a franchise as a standard the film fails to meet?",
+      "R": "heavy",
+      "D": "high",
+      "family": [
+        "Equality"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P80",
+      "nl": "Using id to recognize a source-material cue, does the review imply an otherwise strange creative choice makes sense only in that context?",
+      "R": "heavy",
+      "D": "high",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P81",
+      "nl": "When id signals a sequel or a remake, does the review imply the film mistakes audience recognition for actual storytelling?",
+      "R": "heavy",
+      "D": "high",
+      "family": [
+        "Negation"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P82",
+      "nl": "Does the review imply the movie identified by id should be read as a self-aware genre play?",
+      "R": "heavy",
+      "D": "high",
+      "family": [
+        "Equality"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P83",
+      "nl": "Does the review imply the film works more like visual art or painting than conventional narrative cinema?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Equality",
+        "Ordinal"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P84",
+      "nl": "Does the review suggest the title in id is enjoyable mainly for viewers with prior fandom or background knowledge?",
+      "R": "heavy",
+      "D": "high",
+      "family": [
+        "Equality"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P85",
+      "nl": "Does the review frame obvious flaws as part of the title's midnight-movie appeal?",
+      "R": "heavy",
+      "D": "high",
+      "family": [
+        "Equality"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P86",
+      "nl": "Does the review imply that a historical reference visible in id is necessary to understand the film's significance?",
+      "R": "heavy",
+      "D": "high",
+      "family": [
+        "Equality",
+        "Temporal"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P87",
+      "nl": "Does the review imply the movie identified by id has aged well?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Temporal"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P88",
+      "nl": "Does the review imply contemporary viewers need historical context to understand the film's effect?",
+      "R": "heavy",
+      "D": "high",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P89",
+      "nl": "Does the review mention later influence as part of its judgment?",
+      "R": "heavy",
+      "D": "high",
+      "family": [
+        "Temporal"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P90",
+      "nl": "Does the review imply that the premise named in id becomes a coherent fictional system rather than just a title label?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Equality"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P91",
+      "nl": "Does the review connect setting details to moral meaning?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P92",
+      "nl": "Does the review imply off-screen space shape the movie's impact?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P93",
+      "nl": "Does the review imply the movie identified by id turns a limited setting into a strength?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Negation"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P94",
+      "nl": "Does the review imply the film asks more serious questions than its surface topic suggests?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Ordinal"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P95",
+      "nl": "Does the review imply the emotional stakes are smaller than the plot situation suggests?",
+      "R": "heavy",
+      "D": "low",
+      "family": [
+        "Ordinal"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P96",
+      "nl": "Does the review imply the film rewards prior knowledge more than standalone viewing?",
+      "R": "heavy",
+      "D": "high",
+      "family": [
+        "Ordinal"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P97",
+      "nl": "Does the review imply continuity with an earlier sequel matters more than novelty?",
+      "R": "heavy",
+      "D": "high",
+      "family": [
+        "Ordinal"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P98",
+      "nl": "For the movie indicated by id, does the review quote or paraphrase a memorable line from the film?",
+      "R": "heavy",
+      "D": "high",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P99",
+      "nl": "Does the review's style imitate or echo the genre implied by the movie identified by id?",
+      "R": "heavy",
+      "D": "high",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    },
+    {
+      "id": "P100",
+      "nl": "Does the review frame the movie identified by id through a comparison to another franchise?",
+      "R": "heavy",
+      "D": "high",
+      "family": [
+        "Pattern"
+      ],
+      "uses": {
+        "table": "reviews",
+        "columns": [
+          "id",
+          "reviewText"
+        ]
+      }
+    }
+  ]
+}

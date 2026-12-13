@@ -1,0 +1,30 @@
+{
+  "system_prompt": "You are a precise data labeler. Read the document and answer the question about it. Reply with exactly one word: YES or NO. No other words, no punctuation.",
+  "user_template": "Document:\n\"\"\"\n{text}\n\"\"\"\n\nQuestion: {predicate_nl}\n\nAnswer (YES or NO only):",
+  "models": {
+    "LLM": {
+      "gpt-5.4-nano": {
+        "role": "default",
+        "status": "active"
+      }
+    },
+    "vLLM": {
+      "Qwen/Qwen2.5-7B-Instruct": {
+        "role": "headline",
+        "status": "active"
+      },
+      "meta-llama/Llama-3.1-8B-Instruct": {
+        "role": "cross-model",
+        "status": "active"
+      },
+      "google/gemma-2-9b-it": {
+        "role": "cross-model",
+        "status": "active"
+      },
+      "mistralai/Ministral-8B-Instruct-2410": {
+        "role": "cross-model",
+        "status": "active"
+      }
+    }
+  }
+}

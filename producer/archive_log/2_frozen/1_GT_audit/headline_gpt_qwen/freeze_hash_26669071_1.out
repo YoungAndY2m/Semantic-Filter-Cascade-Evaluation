@@ -1,0 +1,6 @@
+[4_freeze] dataset=amazon substrate=llm out_dir=/data/gpfs/projects/punim3020/LM_producer/outputs/clean_frozen/amazon_row_100K_frozen/llm predicates=/data/gpfs/projects/punim3020/LM_producer/predicates/amazon_frozen.json
+[freeze] out_dir=/data/gpfs/projects/punim3020/LM_producer/outputs/clean_frozen/amazon_row_100K_frozen/llm
+[freeze] parse_failures=0 empty_matrix_cells=0 n_rows=100000
+[freeze] predicate_nl_sha256=79112c4e3c6e2b764000b0845d9784d1e1caf7ba7b35d28b20497aba8eebd5bd
+[freeze] label_matrix_sha256=3b29dce7c0a81f6a22809d2f8339117041fb785fc7a20a3747033f49cdcc988d
+[freeze] wrote -> /data/gpfs/projects/punim3020/LM_producer/outputs/clean_frozen/amazon_row_100K_frozen/llm/freeze.json

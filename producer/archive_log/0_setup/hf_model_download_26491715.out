@@ -1,0 +1,18 @@
+include_deferred=False
+will download: ['Qwen/Qwen2.5-7B-Instruct', 'meta-llama/Llama-3.1-8B-Instruct', 'google/gemma-2-9b-it', 'mistralai/Ministral-8B-Instruct-2410']
+
+===== Qwen/Qwen2.5-7B-Instruct =====
+OK: /data/gpfs/projects/punim3020/LM_producer/.cache/huggingface/hub/models--Qwen--Qwen2.5-7B-Instruct/snapshots/a09a35458c702b33eeacc393d103063234e8bc28
+
+===== meta-llama/Llama-3.1-8B-Instruct =====
+OK: /data/gpfs/projects/punim3020/LM_producer/.cache/huggingface/hub/models--meta-llama--Llama-3.1-8B-Instruct/snapshots/0e9e39f249a16976918f6564b8830bc894c89659
+
+===== google/gemma-2-9b-it =====
+OK: /data/gpfs/projects/punim3020/LM_producer/.cache/huggingface/hub/models--google--gemma-2-9b-it/snapshots/11c9b309abf73637e4b6f9a3fa1e92e615547819
+
+===== mistralai/Ministral-8B-Instruct-2410 =====
+OK: /data/gpfs/projects/punim3020/LM_producer/.cache/huggingface/hub/models--mistralai--Ministral-8B-Instruct-2410/snapshots/2f494a194c5b980dfb9772cb92d26cbb671fce5a
+
+==== summary ====
+ok  : ['Qwen/Qwen2.5-7B-Instruct', 'meta-llama/Llama-3.1-8B-Instruct', 'google/gemma-2-9b-it', 'mistralai/Ministral-8B-Instruct-2410']
+fail: []

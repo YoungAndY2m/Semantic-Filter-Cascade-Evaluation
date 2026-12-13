@@ -1,0 +1,20 @@
+MIN_CHARS=20
+AMAZON_DEDUP_KEY=text
+REQUIRE_AMAZON_SUMMARY=False
+[Amazon] input: /data/gpfs/projects/punim3020/LM_producer/dataset/FlockMTL/Reviews.csv
+[Amazon] output: /data/gpfs/projects/punim3020/LM_producer/dataset/FlockMTL_amazon.csv
+[Amazon] raw rows: 568454
+[Amazon] dropped_text_null_or_empty: 0
+[Amazon] dropped_text_too_short: 2
+[Amazon] dropped_summary_empty: 0
+[Amazon] dropped_duplicate_text: 175269
+[Amazon] cleaned rows written: 393183
+[Amazon] cleaned ids sha256: 32ac41d5e6c25e0bc98f44d27986c106bbc4c2aeeed5cdd6343f94a65eaae42b
+[Movie] input: /data/gpfs/projects/punim3020/LM_producer/dataset/SemBench/movie/rotten_tomatoes_movie_reviews.csv
+[Movie] output: /data/gpfs/projects/punim3020/LM_producer/dataset/SemBench_movie.csv
+[Movie] raw rows: 1444963
+[Movie] dropped_reviewtext_null_or_empty: 69225
+[Movie] dropped_reviewtext_too_short: 9101
+[Movie] dropped_duplicate_reviewtext: 14417
+[Movie] cleaned rows written: 1352220
+[Movie] cleaned ids sha256: 272fd09d7d0dc5ad21c929b7909d1e6cea1a9056fac2c7b7bfa35b38d86ae85f

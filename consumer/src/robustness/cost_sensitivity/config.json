@@ -1,0 +1,25 @@
+{
+  "inventory": "../../../config/evaluation/inventory.json",
+  "protocol": "../../../config/evaluation/x0_protocol.json",
+  "profile_root": "../../../outputs/k-scan/full6",
+  "x0_analysis": "../../../outputs/evaluation/x0/analysis/core",
+  "predicates": "../../../../producer/predicates",
+  "prompt": "../../../../producer/metadata/prompt.json",
+  "output_root": "../../../outputs/robustness/cost_sensitivity",
+  "model": "qwen",
+  "tokenizer": "Qwen/Qwen2.5-7B-Instruct",
+  "quantum": 0.001,
+  "main": ["M0_fixed", "R1_row_tokens", "R2_row_lognormal", "B1_batch_prompt", "B2_batch_volume", "C1_prefix_cache", "L1_latency_call"],
+  "models": {
+    "M0_fixed": {},
+    "R1_row_tokens": {},
+    "R2_row_lognormal": {"seed": 42},
+    "B1_batch_prompt": {"B": 16, "delta": 2},
+    "B2_batch_volume": {"alpha": 0.7},
+    "C1_prefix_cache": {"d": 0.9},
+    "L1_latency_call": {"t0": 1000, "rho": 100},
+    "P1_money_io": {"out_in": 4},
+    "P2_fixed_hetero": {"low": 1, "high": 10, "seed": 42},
+    "R4_row_label_coupled": {"beta": 0.5}
+  }
+}

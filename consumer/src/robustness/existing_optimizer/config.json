@@ -1,0 +1,16 @@
+{
+  "inventory": "../../../config/evaluation/inventory.json",
+  "protocol": "../../../config/evaluation/x0_protocol.json",
+  "profile_root": "../../../outputs/k-scan/full6",
+  "output_root": "../../../outputs/robustness/existing_optimizer",
+  "validation_run": "../../../outputs/robustness/existing_SQPE/tier1",
+  "chunk_cascades": {"enumerated": 200000, "sampled": 12500},
+  "pz": {
+    "regimes": {"abacus_b100": {"fixed": 100, "per_filter": 0}, "abacus_b50xk": {"fixed": 0, "per_filter": 50}},
+    "j": 4,
+    "train_prefix": 3000,
+    "naive_selectivity": 0.5,
+    "naive_cost": 1001.25,
+    "tie_rtol": 1e-9
+  }
+}

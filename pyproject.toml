@@ -1,0 +1,72 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dsr-producer"
+version = "0.1.0"
+description = "DSR reproduction framework with producer and consumer falsification support."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "numpy>=1.26,<2.3",
+    "pandas>=3,<4",
+]
+
+[project.optional-dependencies]
+consumer = [
+    "numpy>=1.26,<2.3",
+    "pandas>=3,<4",
+]
+openai = [
+    "openai",
+]
+vllm = [
+    "huggingface-hub",
+    "pyarrow",
+    "torch==2.8.0",
+    "transformers>=4.55.2,<5",
+    "vllm==0.10.2",
+]
+analysis = [
+    "CairoSVG>=2.7,<3",
+    "matplotlib",
+    "seaborn",
+    "scikit-learn",
+]
+dev = [
+    "ipykernel",
+    "pytest",
+]
+
+[project.scripts]
+producer = "producer:main"
+consumer = "falsification.cli:main"
+consumer-evaluator = "falsification.cli:evaluator_main"
+
+[tool.setuptools]
+py-modules = ["producer", "producer_config"]
+packages = ["kernel", "falsification", "util", "pairwise", "evaluation", "evaluation.x1", "evaluation.estimators", "evaluation.estimators.oracle", "evaluation.estimators.sampling", "evaluation.metrics", "dsr_framework"]
+package-dir = {"" = "producer", kernel = "consumer/src/kernel", falsification = "consumer/src/falsification", util = "consumer/src/util", pairwise = "consumer/src/pairwise", evaluation = "consumer/src/evaluation", dsr_framework = "."}
+include-package-data = false
+
+[tool.setuptools.package-data]
+falsification = ["*.sh"]
+pairwise = ["*.sh"]
+evaluation = ["*.sh"]
+dsr_framework = [
+    "README.md", "config.toml", "common_env.sh", "environment.yml",
+    "consumer/README.md", "consumer/run_evaluation_all.sh",
+    "consumer/run_full_all.sh", "consumer/run_k_scan_all.sh", "consumer/run_reproduce.sh",
+    "consumer/src/*/*.py", "consumer/src/*/*.sh", "consumer/src/*/*.md",
+    "consumer/src/*/*/*.py", "consumer/src/*/*/*/*.py",
+    "consumer/analysis/*/*.py", "consumer/analysis/*/*.sh", "consumer/plot/*.py",
+    "consumer/analysis/falsification/full.ipynb",
+    "consumer/config/*/*.json", "consumer/test/*.py",
+    "producer/README.md", "producer/*.py", "producer/preprocess/*.py",
+    "producer/outputs/*.py", "producer/predicates/*.py",
+    "producer/predicates/*.json", "producer/predicates/*.csv",
+    "producer/metadata/*.json", "producer/slurm/*.sbatch",
+    "producer/slurm/archive/*.sbatch",
+    "producer/archive_log/2_frozen/1_GT_audit/other_vllm/README.md",
+]

@@ -1,0 +1,20 @@
+# Complete DSR framework environment.
+name: DSR
+
+channels:
+  - conda-forge
+
+dependencies:
+  - python=3.12.13
+  - pip
+  - numpy=2.2.6
+  - pandas=3.0.5
+  - ipykernel
+  - pytest
+  - pip:
+      - -e .[consumer,openai,vllm,analysis]
+      - scipy==1.18.0
+      - scikit-learn==1.9.0
+      - matplotlib==3.11.1
+      - CairoSVG==2.9.0
+      - transformers==4.57.6

@@ -1,0 +1,101 @@
+id,text,dimension,category,column
+P1,Does the summary identify the reviewed item as a grocery product or pet food?,R-low x D-low,Equality,Summary
+P2,Is the review primarily about product quality rather than seller service?,R-low x D-low,"Negation, Ordinal",Text
+P3,Does the review mainly evaluate sensory quality?,R-low x D-low,Pattern,Text
+P4,"Does the review mention customer service, seller communication, or manufacturer support?",R-low x D-low,Pattern,Text
+P5,Does the review mention what the product is made from?,R-low x D-low,Pattern,Text
+P6,Does the review mention texture-related handling in the usage?,R-low x D-low,Pattern,Text
+P7,Does the review mention a ingredient-safety concern such as allergy?,R-low x D-high,Pattern,Text
+P8,Does the review confirm that the product served its intended use?,R-low x D-low,Pattern,Text
+P9,Does the review explicitly name a brand or marketplace platform?,R-low x D-high,Pattern,Text
+P10,Does the review explain why the reviewer wanted to buy the product?,R-low x D-low,Pattern,Text
+P11,Is the review written in a casual first-person consumer style?,R-low x D-low,Equality,Text
+P12,Is this review POSITIVE about the product?,R-low x D-low,Equality,Text
+P13,Is this review NEGATIVE about the product?,R-low x D-low,Equality,Text
+P14,Does the review explicitly use recommendation or warning language?,R-low x D-low,Pattern,Text
+P15,Does the review mention a star rating or score inside the phrase?,R-low x D-low,Ordinal,Text
+P16,Does the review express both praise and criticism?,R-low x D-low,"Equality, Negation",Text
+P17,Does the review provide an important limitation or caveat?,R-low x D-low,Pattern,Text
+P18,Does the review say the product did not match the advertised description?,R-low x D-low,"Negation, Pattern",Text
+P19,Does the review say an expected accessory was missing?,R-low x D-low,"Negation, Pattern",Text
+P20,Does the review mention that a product with the wrong color was delivered?,R-low x D-low,Pattern,Text
+P21,Does the review mention that the product arrived physically compromised?,R-low x D-low,Pattern,Text
+P22,Does the review mention that the product never arrived?,R-low x D-low,"Negation, Pattern",Text
+P23,Does the review mention a terrible post-shopping experience?,R-low x D-low,Pattern,Text
+P24,Does the review mention a good return or refund service experience?,R-low x D-low,Pattern,Text
+P25,Does the review say shipping was delayed because of a holiday?,R-low x D-high,Temporal,Text
+P26,Does the review mention that the product was used up quickly?,R-low x D-low,Pattern,Text
+P27,Does the review mention recent delivery?,R-low x D-low,Temporal,Text
+P28,Does the review mention repeated or long-term use over time?,R-low x D-low,Temporal,Text
+P29,Does the review mention product age?,R-low x D-low,Temporal,Text
+P30,Does the review mention that the packaging quality is good?,R-low x D-low,Pattern,Text
+P31,Does the review explicitly mention instructions?,R-low x D-low,Pattern,Text
+P32,Does the review contrast the received product with what the reviewer expected?,R-low x D-low,Pattern,Text
+P33,Does the review contrast this product with a more expensive or competing brand?,R-low x D-high,Ordinal,Text
+P34,Does the review mention how many people the product was intended to cover?,R-low x D-low,Ordinal,Text
+P35,Does the review use value language in an evaluative way?,R-low x D-low,Pattern,Text
+P36,Does the review compare the product price for online and in-store shopping?,R-low x D-low,Ordinal,Text
+P37,Does the review say the product was not worth buying?,R-low x D-low,Equality,Text
+P38,Does the review say the product weight is less than one pound?,R-low x D-low,Ordinal,Text
+P39,Does the review mention a numeric quantity?,R-low x D-low,Ordinal,Text
+P40,Does the review describe sensory intensity as too weak or too much?,R-low x D-low,Ordinal,Text
+P41,Does the review say the product is too large to fit in a regular container intended for that kind of product?,R-low x D-low,Ordinal,Text
+P42,Does the review mention that there are too few color choices for the product?,R-low x D-low,Ordinal,Text
+P43,Does the review mention more than three disadvantages of the product?,R-low x D-low,Ordinal,Text
+P44,Is the review text more than 300 characters long?,R-low x D-low,Ordinal,Text
+P45,Does the review say the product is for a specific event time such as a party?,R-low x D-high,Temporal,Text
+P46,Does the review mention a childhood or early-life memory of using the product?,R-low x D-low,Pattern,Text
+P47,Does the review mention a reason for buying a gift online instead of in a store?,R-low x D-low,"Negation, Pattern",Text
+P48,Does the review report that someone besides the reviewer thought the product was good?,R-low x D-low,Pattern,Text
+P49,Does the review indicate that another person other than the reviewer liked the product?,R-low x D-low,Ordinal,Text
+P50,Does the review mention using the product at a particular time of day?,R-low x D-low,Temporal,Text
+P51,Does the review mention a use case where the user improves the product by using another auxiliary item?,R-low x D-low,Pattern,Text
+P52,Is the review written as a tutorial for proper product usage?,R-low x D-low,Equality,Text
+P53,Does the review discuss the buyer's personal life?,R-low x D-low,Pattern,Text
+P54,Does the review mention specific product details while referring to a literature or cultural work?,R-low x D-high,Pattern,Text
+P55,Does the review compare different flavors or varieties within the same product line?,R-low x D-low,Ordinal,Text
+P56,"Does the review mention subscription, or automatic delivery behavior?",R-low x D-low,Pattern,Text
+P57,Does the review judge whether the product's physical form was appropriate for its intended use?,R-heavy x D-low,Pattern,Text
+P58,Does the review infer that product size affected satisfaction?,R-heavy x D-low,Ordinal,Text
+P59,Does the review imply the product is suitable for another specific user group?,R-heavy x D-low,Pattern,Text
+P60,Does the review categorize the buyer as a certain type of person using adjectives rather than job nouns?,R-heavy x D-low,"Negation, Ordinal",Text
+P61,Does the review say the product helped the user overcome a problem?,R-heavy x D-low,Pattern,Text
+P62,Does the review infer a well-known story to support its point?,R-heavy x D-low,Pattern,Text
+P63,Is the review primarily a narrative about personal use rather than a short product rating?,R-heavy x D-low,"Negation, Ordinal",Text
+P64,Is the review written as advice to future buyers rather than only as a personal diary?,R-heavy x D-low,"Negation, Ordinal",Text
+P65,"Is the tone persuasive, warning, or advisory rather than merely descriptive?",R-heavy x D-low,"Negation, Ordinal",Text
+P66,Is the review essentially identifying the product as a trustworthy everyday staple rather than a novelty purchase?,R-heavy x D-low,"Negation, Ordinal",Text
+P67,Does the review imply a positive recommendation even if it never explicitly says recommend?,R-heavy x D-low,"Negation, Pattern",Text
+P68,Does the review imply a negative verdict even if it contains neutral product details?,R-heavy x D-low,Pattern,Text
+P69,Does the review imply the reviewer rejected the product for safety or ethical reasons rather than ordinary quality?,R-heavy x D-low,"Negation, Ordinal",Text
+P70,Does the review imply the reviewer would not buy again even without saying so directly?,R-heavy x D-low,"Negation, Pattern",Text
+P71,Does the review imply a tradeoff where one praised attribute is outweighed by a separate drawback?,R-heavy x D-low,Pattern,Text
+P72,Does the review's emotional conclusion oppose at least one factual detail in the text?,R-heavy x D-low,"Negation, Ordinal",Text
+P73,Does the review imply unusually high satisfaction from multiple positive cues?,R-heavy x D-low,Pattern,Text
+P74,Does the review imply unusually high dissatisfaction from multiple complaint cues?,R-heavy x D-low,Pattern,Text
+P75,Does the review reason about how packaging or storage affected the product experience?,R-heavy x D-low,Pattern,Text
+P76,Does the review imply the product should be judged by performance in a use context rather than by standalone quality?,R-heavy x D-low,"Negation, Ordinal",Text
+P77,Does the review imply the reviewer changed opinion after using the product recently?,R-heavy x D-low,Temporal,Text
+P78,Does the review imply that a timing constraint determined whether the purchase succeeded?,R-heavy x D-low,Pattern,Text
+P79,Does the review imply long-term loyalty or repeated purchasing behavior?,R-heavy x D-low,Temporal,Text
+P80,Does the review imply the product works better after a certain user action?,R-heavy x D-low,Pattern,Text
+P81,Does a key word from the summary appear explicitly in the review text?,R-low x D-low,Pattern,Summary; Text
+P82,Is the summary a short fragment while the review text is a complete explanatory sentence?,R-low x D-low,Equality,Summary; Text
+P83,Do the summary and review text refer to the same shopping stage?,R-low x D-low,Equality,Summary; Text
+P84,Does the summary mention a quantity of the product that is also discussed in the text?,R-low x D-high,Ordinal,Summary; Text
+P85,Does the summary mention a fixed time that the review text also describes?,R-low x D-high,Temporal,Summary; Text
+P86,Does the summary mention a product package that the text describes in more detail?,R-low x D-high,Ordinal,Summary; Text
+P87,Is the sentiment polarity of the summary the same as the sentiment polarity of the text?,R-low x D-low,Equality,Summary; Text
+P88,Does the summary contradict the review text about whether the product was good?,R-heavy x D-low,"Negation, Pattern",Summary; Text
+P89,Does the text add a longer-term usage history not visible from the summary?,R-low x D-low,"Negation, Pattern",Summary; Text
+P90,"Does the summary mention size or amount and the text clarify whether it was too large, too small, enough, or insufficient?",R-low x D-high,Ordinal,Summary; Text
+P91,Does the summary fail to reflect an important limitation or caveat in the text?,R-heavy x D-low,"Negation, Pattern",Summary; Text
+P92,Does the text reveal sarcasm or irony that reverses the emotional meaning of the summary?,R-heavy x D-low,Pattern,Summary; Text
+P93,Does the summary's short label identify the same beneficiary that the review text discusses after interpretation?,R-heavy x D-low,Equality,Summary; Text
+P94,Do the summary and text together form a coherent buyer-facing recommendation or warning?,R-heavy x D-low,Pattern,Summary; Text
+P95,Does the combined summary and text imply stronger praise than the summary alone suggests?,R-heavy x D-low,Ordinal,Summary; Text
+P96,"Does interpreting both fields reveal surprise, shock, or relief that is not obvious from the summary alone?",R-heavy x D-low,"Negation, Pattern",Summary; Text
+P97,Does the summary sound like a product-quality judgment while the text is mainly about packaging service?,R-heavy x D-low,Pattern,Summary; Text
+P98,Does the summary mention liking or disliking the item while the text explains that a specific user group or recipient drove that reaction?,R-heavy x D-low,Pattern,Summary; Text
+P99,Does the summary's taste or flavor claim need the text's appearance evidence to interpret it?,R-heavy x D-high,Pattern,Summary; Text
+P100,Does the text show that the summary's rating depends on a certain usage condition?,R-heavy x D-low,Ordinal,Summary; Text

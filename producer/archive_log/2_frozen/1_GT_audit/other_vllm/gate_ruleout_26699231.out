@@ -1,0 +1,24 @@
+[3_3_freeze_gate] conda run --no-capture-output -n LM_producer python /data/gpfs/projects/punim3020/LM_producer/outputs/3_freeze_gate.py --cross-csv /data/gpfs/projects/punim3020/LM_producer/archive_log/2_frozen/1_GT_audit/other_vllm/sigma_cross_gemma.csv --sigma-report /data/gpfs/projects/punim3020/LM_producer/archive_log/2_frozen/1_GT_audit/other_vllm/sigma_report_gemma.csv --out /data/gpfs/projects/punim3020/LM_producer/archive_log/2_frozen/1_GT_audit/other_vllm/sigma_freeze_rule_out_gemma.csv --predicates-suffix _frozen
+
+wrote /data/gpfs/projects/punim3020/LM_producer/archive_log/2_frozen/1_GT_audit/other_vllm/sigma_freeze_rule_out_gemma.csv  (80 predicates)
+
+[amazon] KEEP 36 / RULE_OUT 4  (of 40)
+    rule_out[vllm-extreme      ]   3: P14, P63, P93
+    rule_out[guided-heavy      ]   1: P94
+    flag[sigma-disagreement]   4 (KEPT): P59, P86, P89, P95
+    flag[guided-light      ]   3 (KEPT): P1, P8, P79
+    flag[gpt-only-extreme  ]   2 (KEPT): P87, P91
+    KEEP pool (36): P1, P2, P3, P5, P7, P8, P9, P10, P12, P13, P18, P28, P33, P37, P39, P48, P57, P59, P64, P67, P70, P73, P74, P76, P77, P79, P82, P83, P84, P85, P86, P87, P89, P90, P91, P95
+    KEEP RxD distribution: [R-low x D-low] 17  [R-low x D-high] 7  [R-heavy x D-low] 12  [R-heavy x D-high] 0
+
+[movie] KEEP 38 / RULE_OUT 2  (of 40)
+    rule_out[real-rare         ]   1: P23
+    rule_out[vllm-extreme      ]   1: P53
+    flag[sigma-disagreement]   7 (KEPT): P7, P50, P68, P74, P80, P95, P99
+    flag[guided-light      ]   4 (KEPT): P1, P10, P12, P75
+    flag[gpt-only-extreme  ]   3 (KEPT): P54, P76, P89
+    KEEP pool (38): P1, P2, P3, P4, P5, P7, P8, P10, P12, P14, P15, P21, P25, P28, P29, P30, P31, P32, P44, P45, P46, P50, P54, P55, P59, P68, P74, P75, P76, P79, P80, P89, P91, P92, P93, P95, P99, P100
+    KEEP RxD distribution: [R-low x D-low] 8  [R-low x D-high] 5  [R-heavy x D-low] 16  [R-heavy x D-high] 9
+
+[freeze-gate] 80 predicates, 74 KEEP, 6 RULE_OUT; verdict cross-check mismatches: 0
+[freeze-gate] NOTE: KEEP = freezable pool only. The 20-40 freeze set is still a human pick for family-correlated + orthogonal coverage, not a σ ranking.

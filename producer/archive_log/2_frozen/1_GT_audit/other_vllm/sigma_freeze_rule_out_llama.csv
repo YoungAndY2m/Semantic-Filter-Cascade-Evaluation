@@ -1,0 +1,81 @@
+dataset,predicate_id,RxD,decision,reasons,flags,sigma_vllm,sigma_llm,abs_delta,guided,empty,guided_share,nl
+amazon,P1,R-low x D-low,RULE_OUT,vllm-extreme,,0.014586,0.0379,0.023314,0,0,0.0,Does the summary identify the reviewed item as a grocery product or pet food?
+amazon,P2,R-low x D-low,KEEP,,,0.892333,0.92874,0.036407,0,0,0.0,Is the review primarily about product quality rather than seller service?
+amazon,P3,R-low x D-low,KEEP,,,0.600461,0.59898,0.001481,0,0,0.0,Does the review mainly evaluate sensory quality?
+amazon,P5,R-low x D-low,KEEP,,,0.129548,0.21468,0.085132,0,0,0.0,Does the review mention what the product is made from?
+amazon,P7,R-low x D-high,KEEP,,,0.040358,0.04179,0.001432,0,0,0.0,Does the review mention a ingredient-safety concern such as allergy?
+amazon,P8,R-low x D-low,KEEP,,,0.799116,0.72034,0.078776,0,0,0.0,Does the review confirm that the product served its intended use?
+amazon,P9,R-low x D-high,KEEP,,,0.288431,0.36605,0.077619,0,0,0.0,Does the review explicitly name a brand or marketplace platform?
+amazon,P10,R-low x D-low,KEEP,,sigma-disagreement,0.296206,0.6022,0.305994,0,0,0.0,Does the review explain why the reviewer wanted to buy the product?
+amazon,P12,R-low x D-low,KEEP,,,0.773004,0.81746,0.044456,0,0,0.0,Is this review POSITIVE about the product?
+amazon,P13,R-low x D-low,KEEP,,,0.191232,0.269,0.077768,0,0,0.0,Is this review NEGATIVE about the product?
+amazon,P14,R-low x D-low,KEEP,,,0.63605,0.69833,0.06228,0,0,0.0,Does the review explicitly use recommendation or warning language?
+amazon,P18,R-low x D-low,KEEP,,,0.197053,0.09058,0.106473,0,0,0.0,Does the review say the product did not match the advertised description?
+amazon,P28,R-low x D-low,KEEP,,,0.406312,0.27296,0.133352,0,0,0.0,Does the review mention repeated or long-term use over time?
+amazon,P33,R-low x D-high,KEEP,,,0.16005,0.14026,0.01979,0,0,0.0,Does the review contrast this product with a more expensive or competing brand?
+amazon,P37,R-low x D-low,KEEP,,,0.155693,0.11218,0.043513,0,0,0.0,Does the review say the product was not worth buying?
+amazon,P39,R-low x D-low,KEEP,,,0.316339,0.37652,0.060181,0,0,0.0,Does the review mention a numeric quantity?
+amazon,P48,R-low x D-low,KEEP,,,0.180252,0.27697,0.096718,0,0,0.0,Does the review report that someone besides the reviewer thought the product was good?
+amazon,P57,R-heavy x D-low,KEEP,,,0.446408,0.1973,0.249108,0,0,0.0,Does the review judge whether the product's physical form was appropriate for its intended use?
+amazon,P59,R-heavy x D-low,KEEP,,sigma-disagreement,0.694565,0.22358,0.470985,0,0,0.0,Does the review imply the product is suitable for another specific user group?
+amazon,P63,R-heavy x D-low,KEEP,,,0.913534,0.96991,0.056376,0,0,0.0,Is the review primarily a narrative about personal use rather than a short product rating?
+amazon,P64,R-heavy x D-low,RULE_OUT,vllm-extreme,,0.998497,0.70512,0.293377,0,0,0.0,Is the review written as advice to future buyers rather than only as a personal diary?
+amazon,P67,R-heavy x D-low,KEEP,,,0.870297,0.8546,0.015697,0,0,0.0,Does the review imply a positive recommendation even if it never explicitly says recommend?
+amazon,P70,R-heavy x D-low,KEEP,,,0.462975,0.17561,0.287365,0,0,0.0,Does the review imply the reviewer would not buy again even without saying so directly?
+amazon,P73,R-heavy x D-low,KEEP,,,0.781041,0.70022,0.080821,0,0,0.0,Does the review imply unusually high satisfaction from multiple positive cues?
+amazon,P74,R-heavy x D-low,KEEP,,,0.228306,0.14336,0.084946,0,0,0.0,Does the review imply unusually high dissatisfaction from multiple complaint cues?
+amazon,P76,R-heavy x D-low,KEEP,,,0.978717,0.8923,0.086417,0,0,0.0,Does the review imply the product should be judged by performance in a use context rather than by standalone quality?
+amazon,P77,R-heavy x D-low,KEEP,,,0.314609,0.23289,0.081719,0,0,0.0,Does the review imply the reviewer changed opinion after using the product recently?
+amazon,P79,R-heavy x D-low,KEEP,,,0.625597,0.49609,0.129507,0,0,0.0,Does the review imply long-term loyalty or repeated purchasing behavior?
+amazon,P82,R-low x D-low,KEEP,,,0.470041,0.45988,0.010161,0,0,0.0,Is the summary a short fragment while the review text is a complete explanatory sentence?
+amazon,P83,R-low x D-low,KEEP,,,0.814023,0.96797,0.153947,0,0,0.0,Do the summary and review text refer to the same shopping stage?
+amazon,P84,R-low x D-high,KEEP,,,0.221599,0.30541,0.083811,0,0,0.0,Does the summary mention a quantity of the product that is also discussed in the text?
+amazon,P85,R-low x D-high,KEEP,,,0.079945,0.05896,0.020985,0,0,0.0,Does the summary mention a fixed time that the review text also describes?
+amazon,P86,R-low x D-high,KEEP,,,0.358373,0.48254,0.124167,0,0,0.0,Does the summary mention a product package that the text describes in more detail?
+amazon,P87,R-low x D-low,KEEP,,gpt-only-extreme,0.301201,0.99648,0.695279,0,0,0.0,Is the sentiment polarity of the summary the same as the sentiment polarity of the text?
+amazon,P89,R-low x D-low,KEEP,,sigma-disagreement,0.866894,0.11785,0.749044,0,0,0.0,Does the text add a longer-term usage history not visible from the summary?
+amazon,P90,R-low x D-high,KEEP,,,0.250532,0.24467,0.005862,0,0,0.0,"Does the summary mention size or amount and the text clarify whether it was too large, too small, enough, or insufficient?"
+amazon,P91,R-heavy x D-low,KEEP,,gpt-only-extreme,0.309294,0.01717,0.292124,0,0,0.0,Does the summary fail to reflect an important limitation or caveat in the text?
+amazon,P93,R-heavy x D-low,KEEP,,sigma-disagreement,0.947393,0.60426,0.343133,0,0,0.0,Does the summary's short label identify the same beneficiary that the review text discusses after interpretation?
+amazon,P94,R-heavy x D-low,KEEP,,gpt-only-extreme,0.937299,0.98106,0.043761,0,0,0.0,Do the summary and text together form a coherent buyer-facing recommendation or warning?
+amazon,P95,R-heavy x D-low,KEEP,,,0.851227,0.63339,0.217837,0,0,0.0,Does the combined summary and text imply stronger praise than the summary alone suggests?
+movie,P1,R-low x D-low,KEEP,,,0.531495,0.64647,0.114975,0,0,0.0,Is this review POSITIVE about the film?
+movie,P2,R-low x D-low,KEEP,,sigma-disagreement,0.422212,0.79088,0.368668,0,0,0.0,Does this review contain at least one judgmental adjective (good/bad/great/terrible/brilliant/awful/etc.)?
+movie,P3,R-low x D-high,KEEP,,,0.072485,0.10665,0.034165,0,0,0.0,Does this review mention an actor's first name or last name?
+movie,P4,R-low x D-high,KEEP,,,0.089819,0.04749,0.042329,0,0,0.0,Does this review explicitly name the film's director?
+movie,P5,R-heavy x D-low,KEEP,,,0.382147,0.43792,0.055773,0,0,0.0,Does this review express mixed feelings (both praise and criticism)?
+movie,P7,R-heavy x D-low,KEEP,,,0.345081,0.16193,0.183151,0,0,0.0,Does this review use sarcasm or irony?
+movie,P8,R-heavy x D-high,KEEP,,,0.037146,0.04747,0.010324,0,0,0.0,Does this review compare the film to a different specific film (by name)?
+movie,P10,R-low x D-low,KEEP,,,0.120742,0.08819,0.032552,0,0,0.0,Does the review say the director did a good job?
+movie,P12,R-low x D-low,KEEP,,,0.167395,0.03744,0.129955,0,0,0.0,Does the review say that the film is not worth watching?
+movie,P14,R-low x D-low,KEEP,,,0.141458,0.1446,0.003142,0,0,0.0,Does the review contrast the film's good parts with its bad parts?
+movie,P15,R-low x D-low,KEEP,,,0.092274,0.05859,0.033684,0,0,0.0,Does the review mention a lack of originality?
+movie,P21,R-low x D-low,KEEP,,,0.047373,0.03642,0.010953,0,0,0.0,Does the review mention a location?
+movie,P23,R-low x D-high,RULE_OUT,real-rare,,0.014231,0.00455,0.009681,0,0,0.0,Is the original review text written mostly in a non-English language?
+movie,P25,R-low x D-low,KEEP,,sigma-disagreement,0.85945,0.32654,0.53291,0,0,0.0,Is the review written in an informal conversational style?
+movie,P28,R-heavy x D-low,KEEP,,,0.376613,0.37335,0.003263,0,0,0.0,Does the review express mixed feelings where praise and criticism are both important to the verdict?
+movie,P29,R-heavy x D-low,KEEP,,,0.405519,0.26131,0.144209,0,0,0.0,Is the apparent praise in the review actually sarcastic or ironic?
+movie,P30,R-heavy x D-low,KEEP,,,0.590251,0.37385,0.216401,0,0,0.0,Does the review damn the film with faint praise?
+movie,P31,R-heavy x D-low,KEEP,,,0.394737,0.40731,0.012573,0,0,0.0,Does the review express an emotional reaction after watching that motivated the reviewer to write the review?
+movie,P32,R-heavy x D-low,KEEP,,,0.138892,0.08845,0.050442,0,0,0.0,Does the review imply the film is boring?
+movie,P44,R-heavy x D-low,KEEP,,,0.039618,0.05967,0.020052,0,0,0.0,Does the review imply the film builds a vivid sense of place?
+movie,P45,R-heavy x D-low,KEEP,,,0.158265,0.10936,0.048905,0,0,0.0,Does the review imply the film's world feels underdeveloped?
+movie,P46,R-heavy x D-low,KEEP,,,0.06084,0.15493,0.09409,0,0,0.0,Does the review imply the action is easy to visualize from the description?
+movie,P50,R-heavy x D-low,KEEP,,,0.595027,0.45768,0.137347,0,0,0.0,Does the review rely on metaphorical or figurative language to make its judgment?
+movie,P53,R-heavy x D-low,KEEP,,,0.853729,0.96759,0.113861,0,0,0.0,Can the terminology used in review be matched back to id without suggesting a different film?
+movie,P54,R-low x D-high,RULE_OUT,real-rare,,0.004967,0.00663,0.001663,0,0,0.0,"Using id to spot series cues, does the review discuss sequel continuity such as a prior espisode?"
+movie,P55,R-low x D-high,KEEP,,,0.3147,0.16951,0.14519,0,0,0.0,Is a separate named film used as a comparison point rather than the title keyed by id?
+movie,P59,R-low x D-high,KEEP,,,0.22,0.02419,0.19581,0,0,0.0,Does id include a year-like suffix that the review treats as release context?
+movie,P68,R-heavy x D-high,KEEP,,sigma-disagreement,0.857891,0.02256,0.835331,0,0,0.0,Does the review use a title-derived word as a theme rather than merely naming the movie?
+movie,P74,R-heavy x D-high,KEEP,,sigma-disagreement,0.9799,0.08858,0.89132,0,0,0.0,Do the words in id make the film sound like one genre while the review says it plays as another?
+movie,P75,R-heavy x D-low,KEEP,,,0.214628,0.08022,0.134408,0,0,0.0,Does the review say the film lacks the emotional payoff implied by title clues in id?
+movie,P76,R-heavy x D-high,KEEP,,gpt-only-extreme,0.122496,0.00579,0.116706,0,0,0.0,Does the review read the movie title as metaphorical misleading rather than literal?
+movie,P79,R-heavy x D-high,KEEP,,,0.102004,0.02027,0.081734,0,0,0.0,Does the review treat a franchise as a standard the film fails to meet?
+movie,P80,R-heavy x D-high,KEEP,,sigma-disagreement,0.784568,0.18758,0.596988,0,0,0.0,"Using id to recognize a source-material cue, does the review imply an otherwise strange creative choice makes sense only in that context?"
+movie,P89,R-heavy x D-high,KEEP,,gpt-only-extreme,0.070216,0.00973,0.060486,0,0,0.0,Does the review mention later influence as part of its judgment?
+movie,P91,R-heavy x D-low,KEEP,,,0.126972,0.0219,0.105072,0,0,0.0,Does the review connect setting details to moral meaning?
+movie,P92,R-heavy x D-low,KEEP,,,0.054181,0.05958,0.005399,0,0,0.0,Does the review imply off-screen space shape the movie's impact?
+movie,P93,R-heavy x D-low,KEEP,,,0.110038,0.13465,0.024612,0,0,0.0,Does the review imply the movie identified by id turns a limited setting into a strength?
+movie,P95,R-heavy x D-low,KEEP,,sigma-disagreement,0.664094,0.26079,0.403304,0,0,0.0,Does the review imply the emotional stakes are smaller than the plot situation suggests?
+movie,P99,R-heavy x D-high,KEEP,,,0.651304,0.43524,0.216064,0,0,0.0,Does the review's style imitate or echo the genre implied by the movie identified by id?
+movie,P100,R-heavy x D-high,KEEP,,,0.111111,0.06394,0.047171,0,0,0.0,Does the review frame the movie identified by id through a comparison to another franchise?

@@ -1,0 +1,120 @@
+[3_1_audit] conda run --no-capture-output -n LM_producer python /data/gpfs/projects/punim3020/LM_producer/outputs/1_audit.py --dirs outputs/clean_frozen/movie_row_all_frozen/vllm/qwen outputs/clean_frozen/amazon_row_all_frozen/vllm/qwen outputs/clean_frozen/movie_row_100K_frozen/llm outputs/clean_frozen/amazon_row_100K_frozen/llm --root outputs/clean_frozen
+[audit] movie_row_all_frozen/vllm/qwen ...
+[audit] amazon_row_all_frozen/vllm/qwen ...
+[audit] movie_row_100K_frozen/llm ...
+[audit] amazon_row_100K_frozen/llm ...
+  [OK   ] movie_row_all_frozen/vllm/qwen  files exist
+  [OK   ] movie_row_all_frozen/vllm/qwen  matrix has doc_id
+  [OK   ] movie_row_all_frozen/vllm/qwen  matrix doc_id unique
+  [OK   ] movie_row_all_frozen/vllm/qwen  matrix no missing cells
+  [OK   ] movie_row_all_frozen/vllm/qwen  matrix all binary 0/1
+  [OK   ] movie_row_all_frozen/vllm/qwen  predicate group complete vs PRED_TAG
+  [OK   ] movie_row_all_frozen/vllm/qwen  requested preds exist in predicates.json
+  [OK   ] movie_row_all_frozen/vllm/qwen  detail has required cols
+  [OK   ] movie_row_all_frozen/vllm/qwen  detail no dup (doc,pred)
+  [OK   ] movie_row_all_frozen/vllm/qwen  detail answer in {0,1,''}
+  [OK   ] movie_row_all_frozen/vllm/qwen  raw<->answer parse consistent (free rows)
+  [OK   ] movie_row_all_frozen/vllm/qwen  guided raw included preserved (§9.7-4)
+  [OK   ] movie_row_all_frozen/vllm/qwen  detail<->matrix value match
+  [OK   ] movie_row_all_frozen/vllm/qwen  grid coverage (detail rows == cells)
+  [OK   ] movie_row_all_frozen/vllm/qwen  tokens numeric & >=0
+  [OK   ] movie_row_all_frozen/vllm/qwen  latency_ms valid (vllm)
+  [OK   ] movie_row_all_frozen/vllm/qwen  model single-valued == meta
+  [OK   ] movie_row_all_frozen/vllm/qwen  meta n_cells == matrix
+  [OK   ] movie_row_all_frozen/vllm/qwen  meta n_docs*n_preds == n_cells
+  [OK   ] movie_row_all_frozen/vllm/qwen  meta remaining_cells == 0
+  [OK   ] movie_row_all_frozen/vllm/qwen  meta source_n_docs == n_docs
+  [OK   ] movie_row_all_frozen/vllm/qwen  meta predicate_ids == matrix cols
+  [OK   ] movie_row_all_frozen/vllm/qwen  parse_failures == detail empties
+  [OK   ] movie_row_all_frozen/vllm/qwen  guided: pf == resolved+unresolved == sidecar
+  [OK   ] movie_row_all_frozen/vllm/qwen  guided unresolved == 0
+  [OK   ] movie_row_all_frozen/vllm/qwen  guided: matrix == sidecar value
+  [OK   ] movie_row_all_frozen/vllm/qwen  doc_ids_sha256 matches matrix
+  [OK   ] movie_row_all_frozen/vllm/qwen  predicate_ids_sha256 matches matrix
+  [OK   ] movie_row_all_frozen/vllm/qwen  content fidelity (all 40 preds, 200 cells)
+  [OK   ] amazon_row_all_frozen/vllm/qwen  files exist
+  [OK   ] amazon_row_all_frozen/vllm/qwen  matrix has doc_id
+  [OK   ] amazon_row_all_frozen/vllm/qwen  matrix doc_id unique
+  [OK   ] amazon_row_all_frozen/vllm/qwen  matrix no missing cells
+  [OK   ] amazon_row_all_frozen/vllm/qwen  matrix all binary 0/1
+  [OK   ] amazon_row_all_frozen/vllm/qwen  predicate group complete vs PRED_TAG
+  [OK   ] amazon_row_all_frozen/vllm/qwen  requested preds exist in predicates.json
+  [OK   ] amazon_row_all_frozen/vllm/qwen  detail has required cols
+  [OK   ] amazon_row_all_frozen/vllm/qwen  detail no dup (doc,pred)
+  [OK   ] amazon_row_all_frozen/vllm/qwen  detail answer in {0,1,''}
+  [OK   ] amazon_row_all_frozen/vllm/qwen  raw<->answer parse consistent (free rows)
+  [OK   ] amazon_row_all_frozen/vllm/qwen  guided raw included preserved (§9.7-4)
+  [OK   ] amazon_row_all_frozen/vllm/qwen  detail<->matrix value match
+  [OK   ] amazon_row_all_frozen/vllm/qwen  grid coverage (detail rows == cells)
+  [OK   ] amazon_row_all_frozen/vllm/qwen  tokens numeric & >=0
+  [OK   ] amazon_row_all_frozen/vllm/qwen  latency_ms valid (vllm)
+  [OK   ] amazon_row_all_frozen/vllm/qwen  model single-valued == meta
+  [OK   ] amazon_row_all_frozen/vllm/qwen  meta n_cells == matrix
+  [OK   ] amazon_row_all_frozen/vllm/qwen  meta n_docs*n_preds == n_cells
+  [OK   ] amazon_row_all_frozen/vllm/qwen  meta remaining_cells == 0
+  [OK   ] amazon_row_all_frozen/vllm/qwen  meta source_n_docs == n_docs
+  [OK   ] amazon_row_all_frozen/vllm/qwen  meta predicate_ids == matrix cols
+  [OK   ] amazon_row_all_frozen/vllm/qwen  parse_failures == detail empties
+  [OK   ] amazon_row_all_frozen/vllm/qwen  guided: pf == resolved+unresolved == sidecar
+  [OK   ] amazon_row_all_frozen/vllm/qwen  guided unresolved == 0
+  [OK   ] amazon_row_all_frozen/vllm/qwen  guided: matrix == sidecar value
+  [OK   ] amazon_row_all_frozen/vllm/qwen  doc_ids_sha256 matches matrix
+  [OK   ] amazon_row_all_frozen/vllm/qwen  predicate_ids_sha256 matches matrix
+  [OK   ] amazon_row_all_frozen/vllm/qwen  content fidelity (all 40 preds, 200 cells)
+  [OK   ] movie_row_100K_frozen/llm  files exist
+  [OK   ] movie_row_100K_frozen/llm  matrix has doc_id
+  [OK   ] movie_row_100K_frozen/llm  matrix doc_id unique
+  [OK   ] movie_row_100K_frozen/llm  matrix no missing cells
+  [OK   ] movie_row_100K_frozen/llm  matrix all binary 0/1
+  [OK   ] movie_row_100K_frozen/llm  predicate group complete vs PRED_TAG
+  [OK   ] movie_row_100K_frozen/llm  requested preds exist in predicates.json
+  [OK   ] movie_row_100K_frozen/llm  detail has required cols
+  [OK   ] movie_row_100K_frozen/llm  detail no dup (doc,pred)
+  [OK   ] movie_row_100K_frozen/llm  detail answer in {0,1,''}
+  [OK   ] movie_row_100K_frozen/llm  raw<->answer parse consistent (free rows)
+  [OK   ] movie_row_100K_frozen/llm  guided raw included preserved (§9.7-4)
+  [OK   ] movie_row_100K_frozen/llm  detail<->matrix value match
+  [OK   ] movie_row_100K_frozen/llm  grid coverage (detail rows == cells)
+  [OK   ] movie_row_100K_frozen/llm  tokens numeric & >=0
+  [OK   ] movie_row_100K_frozen/llm  latency_ms valid (batch)
+  [OK   ] movie_row_100K_frozen/llm  model single-valued == meta
+  [OK   ] movie_row_100K_frozen/llm  meta n_cells == matrix
+  [OK   ] movie_row_100K_frozen/llm  meta n_docs*n_preds == n_cells
+  [OK   ] movie_row_100K_frozen/llm  meta remaining_cells == 0
+  [OK   ] movie_row_100K_frozen/llm  meta source_n_docs == n_docs
+  [OK   ] movie_row_100K_frozen/llm  meta predicate_ids == matrix cols
+  [OK   ] movie_row_100K_frozen/llm  parse_failures == detail empties
+  [OK   ] movie_row_100K_frozen/llm  no sidecar => guided counts 0
+  [OK   ] movie_row_100K_frozen/llm  doc_ids_sha256 matches matrix
+  [OK   ] movie_row_100K_frozen/llm  predicate_ids_sha256 matches matrix
+  [OK   ] movie_row_100K_frozen/llm  content fidelity (all 40 preds, 200 cells)
+  [OK   ] amazon_row_100K_frozen/llm  files exist
+  [OK   ] amazon_row_100K_frozen/llm  matrix has doc_id
+  [OK   ] amazon_row_100K_frozen/llm  matrix doc_id unique
+  [OK   ] amazon_row_100K_frozen/llm  matrix no missing cells
+  [OK   ] amazon_row_100K_frozen/llm  matrix all binary 0/1
+  [OK   ] amazon_row_100K_frozen/llm  predicate group complete vs PRED_TAG
+  [OK   ] amazon_row_100K_frozen/llm  requested preds exist in predicates.json
+  [OK   ] amazon_row_100K_frozen/llm  detail has required cols
+  [OK   ] amazon_row_100K_frozen/llm  detail no dup (doc,pred)
+  [OK   ] amazon_row_100K_frozen/llm  detail answer in {0,1,''}
+  [OK   ] amazon_row_100K_frozen/llm  raw<->answer parse consistent (free rows)
+  [OK   ] amazon_row_100K_frozen/llm  guided raw included preserved (§9.7-4)
+  [OK   ] amazon_row_100K_frozen/llm  detail<->matrix value match
+  [OK   ] amazon_row_100K_frozen/llm  grid coverage (detail rows == cells)
+  [OK   ] amazon_row_100K_frozen/llm  tokens numeric & >=0
+  [OK   ] amazon_row_100K_frozen/llm  latency_ms valid (batch)
+  [OK   ] amazon_row_100K_frozen/llm  model single-valued == meta
+  [OK   ] amazon_row_100K_frozen/llm  meta n_cells == matrix
+  [OK   ] amazon_row_100K_frozen/llm  meta n_docs*n_preds == n_cells
+  [OK   ] amazon_row_100K_frozen/llm  meta remaining_cells == 0
+  [OK   ] amazon_row_100K_frozen/llm  meta source_n_docs == n_docs
+  [OK   ] amazon_row_100K_frozen/llm  meta predicate_ids == matrix cols
+  [OK   ] amazon_row_100K_frozen/llm  parse_failures == detail empties
+  [OK   ] amazon_row_100K_frozen/llm  no sidecar => guided counts 0
+  [OK   ] amazon_row_100K_frozen/llm  doc_ids_sha256 matches matrix
+  [OK   ] amazon_row_100K_frozen/llm  predicate_ids_sha256 matches matrix
+  [OK   ] amazon_row_100K_frozen/llm  content fidelity (all 40 preds, 200 cells)
+
+[audit] 4 run(s): 0 ERROR, 0 WARN, 112 OK
+[audit] NOTE: integrity-only — this does NOT compute σ or check degeneracy. A green audit is necessary but NOT sufficient for freeze; the σ-sanity Gate is separate.

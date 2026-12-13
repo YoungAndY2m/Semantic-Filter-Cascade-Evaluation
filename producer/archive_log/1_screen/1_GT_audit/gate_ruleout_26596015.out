@@ -1,0 +1,24 @@
+[3_3_freeze_gate] conda run --no-capture-output -n LM_producer python /data/gpfs/projects/punim3020/LM_producer/outputs/3_freeze_gate.py
+
+wrote /data/gpfs/projects/punim3020/LM_producer/outputs/sigma_freeze_rule_out.csv  (200 predicates)
+
+[amazon] KEEP 89 / RULE_OUT 11  (of 100)
+    rule_out[real-rare         ]  10: P11, P20, P22, P24, P25, P35, P41, P42, P45, P54
+    rule_out[guided-heavy      ]   1: P65
+    flag[gpt-only-extreme  ]  11 (KEPT): P19, P34, P38, P47, P62, P87, P91, P92, P94, P96, P99
+    flag[sigma-disagreement]   6 (KEPT): P3, P49, P59, P72, P89, P98
+    flag[guided-light      ]   3 (KEPT): P40, P49, P94
+    KEEP pool (89): P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P12, P13, P14, P15, P16, P17, P18, P19, P21, P23, P26, P27, P28, P29, P30, P31, P32, P33, P34, P36, P37, P38, P39, P40, P43, P44, P46, P47, P48, P49, P50, P51, P52, P53, P55, P56, P57, P58, P59, P60, P61, P62, P63, P64, P66, P67, P68, P69, P70, P71, P72, P73, P74, P75, P76, P77, P78, P79, P80, P81, P82, P83, P84, P85, P86, P87, P88, P89, P90, P91, P92, P93, P94, P95, P96, P97, P98, P99, P100
+    KEEP RxD distribution: [R-low x D-low] 48  [R-low x D-high] 7  [R-heavy x D-low] 33  [R-heavy x D-high] 1
+
+[movie] KEEP 88 / RULE_OUT 12  (of 100)
+    rule_out[real-rare         ]  10: P11, P16, P20, P22, P24, P39, P40, P51, P58, P61
+    rule_out[vllm-extreme      ]   2: P37, P60
+    flag[gpt-only-extreme  ]  16 (KEPT): P6, P18, P23, P48, P49, P54, P56, P65, P69, P76, P77, P81, P86, P89, P96, P98
+    flag[sigma-disagreement]   5 (KEPT): P7, P31, P53, P68, P74
+    flag[guided-light      ]   1 (KEPT): P83
+    KEEP pool (88): P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P12, P13, P14, P15, P17, P18, P19, P21, P23, P25, P26, P27, P28, P29, P30, P31, P32, P33, P34, P35, P36, P38, P41, P42, P43, P44, P45, P46, P47, P48, P49, P50, P52, P53, P54, P55, P56, P57, P59, P62, P63, P64, P65, P66, P67, P68, P69, P70, P71, P72, P73, P74, P75, P76, P77, P78, P79, P80, P81, P82, P83, P84, P85, P86, P87, P88, P89, P90, P91, P92, P93, P94, P95, P96, P97, P98, P99, P100
+    KEEP RxD distribution: [R-low x D-low] 15  [R-low x D-high] 13  [R-heavy x D-low] 40  [R-heavy x D-high] 20
+
+[freeze-gate] 200 predicates, 177 KEEP, 23 RULE_OUT; verdict cross-check mismatches: 0
+[freeze-gate] NOTE: KEEP = freezable pool only. The 20-40 freeze set is still a human pick for family-correlated + orthogonal coverage, not a σ ranking.

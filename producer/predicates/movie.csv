@@ -1,0 +1,101 @@
+id,text,dimension,category,column
+P1,Is this review POSITIVE about the film?,R-low x D-low,Equality,reviewText
+P2,Does this review contain at least one judgmental adjective (good/bad/great/terrible/brilliant/awful/etc.)?,R-low x D-low,Pattern,reviewText
+P3,Does this review mention an actor's first name or last name?,R-low x D-high,Pattern,reviewText
+P4,Does this review explicitly name the film's director?,R-low x D-high,Pattern,reviewText
+P5,Does this review express mixed feelings (both praise and criticism)?,R-heavy x D-low,"Equality, Negation",reviewText
+P6,Is this review purely descriptive of plot/content with NO value judgment?,R-heavy x D-low,"Equality, Negation",reviewText
+P7,Does this review use sarcasm or irony?,R-heavy x D-low,"Equality, Negation",reviewText
+P8,Does this review compare the film to a different specific film (by name)?,R-heavy x D-high,Pattern,reviewText
+P9,Does the review mainly evaluate acting performances?,R-low x D-low,Pattern,reviewText
+P10,Does the review say the director did a good job?,R-low x D-low,Pattern,reviewText
+P11,Does the review simply describe the story without showing the reviewer's personal opinion?,R-low x D-low,Pattern,reviewText
+P12,Does the review say that the film is not worth watching?,R-low x D-low,Equality,reviewText
+P13,Does the review say the film fails despite having a promising idea or premise?,R-low x D-low,Pattern,reviewText
+P14,Does the review contrast the film's good parts with its bad parts?,R-low x D-low,Negation,reviewText
+P15,Does the review mention a lack of originality?,R-low x D-low,Negation,reviewText
+P16,"Does the review mention a numeric rating, star count, grade, or score inside the review text?",R-low x D-low,Pattern,reviewText
+P17,Does the review mention a historical time?,R-low x D-low,Pattern,reviewText
+P18,"Does the review describe the movie as an old story, nostalgic retelling, or stereotype?",R-low x D-low,Pattern,reviewText
+P19,"Does the review mention pacing, speed, slowness, or running time?",R-low x D-low,Pattern,reviewText
+P20,Does the review say the story should continue with another episode?,R-low x D-low,Pattern,reviewText
+P21,Does the review mention a location?,R-low x D-low,Pattern,reviewText
+P22,Does the review say color or visual palette helps establish the scene or setting?,R-low x D-low,Pattern,reviewText
+P23,Is the original review text written mostly in a non-English language?,R-low x D-high,Equality,reviewText
+P24,Does the review include emoji or emoticon content?,R-low x D-high,Pattern,reviewText
+P25,Is the review written in an informal conversational style?,R-low x D-low,Equality,reviewText
+P26,Does the review imply the film is better than expected?,R-heavy x D-low,Ordinal,reviewText
+P27,Does the review imply the film's marketing created a misleading expectation?,R-heavy x D-low,Pattern,reviewText
+P28,Does the review express mixed feelings where praise and criticism are both important to the verdict?,R-heavy x D-low,"Equality, Negation",reviewText
+P29,Is the apparent praise in the review actually sarcastic or ironic?,R-heavy x D-low,"Equality, Negation",reviewText
+P30,Does the review damn the film with faint praise?,R-heavy x D-low,Pattern,reviewText
+P31,Does the review express an emotional reaction after watching that motivated the reviewer to write the review?,R-heavy x D-low,Pattern,reviewText
+P32,Does the review imply the film is boring?,R-heavy x D-low,Equality,reviewText
+P33,Does the review imply the film is funny even if it does not explicitly call it a comedy?,R-heavy x D-low,"Equality, Negation",reviewText
+P34,Does the review imply the film is disturbing or unsettling?,R-heavy x D-low,Equality,reviewText
+P35,Does the review imply the film is intellectually ambitious?,R-heavy x D-low,Equality,reviewText
+P36,Does the review imply the film's virtues depend on tolerating its rough edges?,R-heavy x D-low,Negation,reviewText
+P37,"Does the review treat a specific content element, such as violence or sexual scenes, as the main reason the film is weaker?",R-heavy x D-low,Ordinal,reviewText
+P38,Does the review say an actor elevates weak or ordinary writing?,R-heavy x D-low,Ordinal,reviewText
+P39,Does the review identify poor role fit as a bigger problem than the screenplay?,R-heavy x D-low,"Equality, Ordinal",reviewText
+P40,Does the review trace changes in tempo between scenes and acts?,R-heavy x D-low,Pattern,reviewText
+P41,Does the review imply the film improves after a weak beginning?,R-heavy x D-low,Pattern,reviewText
+P42,Does the review mention that the reviewer's attitude changed after watching the movie?,R-heavy x D-low,Pattern,reviewText
+P43,"Does the review imply the film appeals to memories of childhood, youth, or earlier viewings?",R-heavy x D-low,Temporal,reviewText
+P44,Does the review imply the film builds a vivid sense of place?,R-heavy x D-low,Pattern,reviewText
+P45,Does the review imply the film's world feels underdeveloped?,R-heavy x D-low,Pattern,reviewText
+P46,Does the review imply the action is easy to visualize from the description?,R-heavy x D-low,Equality,reviewText
+P47,Does the review imply the film's scale is larger than its story can support?,R-heavy x D-low,"Equality, Ordinal",reviewText
+P48,Does the review criticize other reviewers' opinions?,R-heavy x D-low,Negation,reviewText
+P49,Does the review use a rhetorical question to criticize the film?,R-heavy x D-low,Negation,reviewText
+P50,Does the review rely on metaphorical or figurative language to make its judgment?,R-heavy x D-low,Pattern,reviewText
+P51,"Using id only as title context, does the review zoom in on a scene-level detail such as a shot?",R-low x D-high,Pattern,id; reviewText
+P52,"Does the id look character-centered, and does the review discuss characterization?",R-low x D-high,Pattern,id; reviewText
+P53,Can the terminology used in review be matched back to id without suggesting a different film?,R-heavy x D-low,Pattern,id; reviewText
+P54,"Using id to spot series cues, does the review discuss sequel continuity such as a prior espisode?",R-low x D-high,Pattern,id; reviewText
+P55,Is a separate named film used as a comparison point rather than the title keyed by id?,R-low x D-high,"Equality, Ordinal",id; reviewText
+P56,Does the review criticize the title wording itself rather than the movie story?,R-low x D-low,Negation,id; reviewText
+P57,"Does the id suggest a sequel, and does the review mention sequel-related context?",R-low x D-high,Pattern,id; reviewText
+P58,"Does the id suggest a return, and does the review discuss resurrecting an older story or character?",R-low x D-high,"Pattern, Temporal",id; reviewText
+P59,Does id include a year-like suffix that the review treats as release context?,R-low x D-high,Pattern,id; reviewText
+P60,"Does the id suggest a real-world location, and does the review discuss local culture rather than generic scenery?",R-low x D-high,Pattern,id; reviewText
+P61,"Does the id suggest a contained location such as a room, house, island, train, or station, and does the review discuss confined space?",R-low x D-high,Pattern,id; reviewText
+P62,"Does the id suggest movement, and does the review discuss a journey through multiple spaces?",R-low x D-high,Pattern,id; reviewText
+P63,Does the review describe the movie identified by id as visually expansive or immersive?,R-low x D-low,Equality,id; reviewText
+P64,"For the movie indicated by id, does the review suggest a different actor would have been better for the role?",R-heavy x D-low,Ordinal,id; reviewText
+P65,"For the movie indicated by id, does the review single out one craft element as especially disappointing?",R-heavy x D-low,"Equality, Ordinal",id; reviewText
+P66,Does the review rank this title near the top of its peer group?,R-heavy x D-low,Ordinal,id; reviewText
+P67,Does the review make the film sound unusually forgettable within the kind of movie suggested by id?,R-heavy x D-low,"Equality, Ordinal",id; reviewText
+P68,Does the review use a title-derived word as a theme rather than merely naming the movie?,R-heavy x D-high,Pattern,id; reviewText
+P69,Does the review use the reviewed movie's title words from the id as part of a wordplay?,R-heavy x D-high,Pattern,id; reviewText
+P70,"Does the id suggest animation, and does the review discuss animation appeal?",R-low x D-high,Pattern,id; reviewText
+P71,"Does the id suggest horror or danger, and does the review discuss fear or threat?",R-low x D-high,Pattern,id; reviewText
+P72,"Does the id suggest romance or love, and does the review discuss relationships?",R-low x D-high,Pattern,id; reviewText
+P73,"Does the id suggest action or war, and does the review discuss physical conflict or action?",R-low x D-high,Pattern,id; reviewText
+P74,Do the words in id make the film sound like one genre while the review says it plays as another?,R-heavy x D-high,"Equality, Negation",id; reviewText
+P75,Does the review say the film lacks the emotional payoff implied by title clues in id?,R-heavy x D-low,"Equality, Negation",id; reviewText
+P76,Does the review read the movie title as metaphorical misleading rather than literal?,R-heavy x D-high,"Equality, Negation",id; reviewText
+P77,Does the review imply the film intentionally breaks genre rules suggested by its title?,R-heavy x D-high,"Equality, Negation",id; reviewText
+P78,Does the review imply the film's title is more interesting than the film itself?,R-heavy x D-low,"Equality, Ordinal",id; reviewText
+P79,Does the review treat a franchise as a standard the film fails to meet?,R-heavy x D-high,Equality,id; reviewText
+P80,"Using id to recognize a source-material cue, does the review imply an otherwise strange creative choice makes sense only in that context?",R-heavy x D-high,Pattern,id; reviewText
+P81,"When id signals a sequel or a remake, does the review imply the film mistakes audience recognition for actual storytelling?",R-heavy x D-high,Negation,id; reviewText
+P82,Does the review imply the movie identified by id should be read as a self-aware genre play?,R-heavy x D-high,Equality,id; reviewText
+P83,Does the review imply the film works more like visual art or painting than conventional narrative cinema?,R-heavy x D-low,"Equality, Ordinal",id; reviewText
+P84,Does the review suggest the title in id is enjoyable mainly for viewers with prior fandom or background knowledge?,R-heavy x D-high,Equality,id; reviewText
+P85,Does the review frame obvious flaws as part of the title's midnight-movie appeal?,R-heavy x D-high,Equality,id; reviewText
+P86,Does the review imply that a historical reference visible in id is necessary to understand the film's significance?,R-heavy x D-high,"Equality, Temporal",id; reviewText
+P87,Does the review imply the movie identified by id has aged well?,R-heavy x D-low,Temporal,id; reviewText
+P88,Does the review imply contemporary viewers need historical context to understand the film's effect?,R-heavy x D-high,Pattern,id; reviewText
+P89,Does the review mention later influence as part of its judgment?,R-heavy x D-high,Temporal,id; reviewText
+P90,Does the review imply that the premise named in id becomes a coherent fictional system rather than just a title label?,R-heavy x D-low,Equality,id; reviewText
+P91,Does the review connect setting details to moral meaning?,R-heavy x D-low,Pattern,id; reviewText
+P92,Does the review imply off-screen space shape the movie's impact?,R-heavy x D-low,Pattern,id; reviewText
+P93,Does the review imply the movie identified by id turns a limited setting into a strength?,R-heavy x D-low,Negation,id; reviewText
+P94,Does the review imply the film asks more serious questions than its surface topic suggests?,R-heavy x D-low,Ordinal,id; reviewText
+P95,Does the review imply the emotional stakes are smaller than the plot situation suggests?,R-heavy x D-low,Ordinal,id; reviewText
+P96,Does the review imply the film rewards prior knowledge more than standalone viewing?,R-heavy x D-high,Ordinal,id; reviewText
+P97,Does the review imply continuity with an earlier sequel matters more than novelty?,R-heavy x D-high,Ordinal,id; reviewText
+P98,"For the movie indicated by id, does the review quote or paraphrase a memorable line from the film?",R-heavy x D-high,Pattern,id; reviewText
+P99,Does the review's style imitate or echo the genre implied by the movie identified by id?,R-heavy x D-high,Pattern,id; reviewText
+P100,Does the review frame the movie identified by id through a comparison to another franchise?,R-heavy x D-high,Pattern,id; reviewText

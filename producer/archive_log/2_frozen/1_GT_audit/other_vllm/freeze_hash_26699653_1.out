@@ -1,0 +1,6 @@
+[4_freeze] dataset=amazon substrate=vllm_gemma out_dir=/data/gpfs/projects/punim3020/LM_producer/outputs/clean_frozen/amazon_row_all_frozen/vllm/gemma predicates=/data/gpfs/projects/punim3020/LM_producer/predicates/amazon_frozen.json
+[freeze] out_dir=/data/gpfs/projects/punim3020/LM_producer/outputs/clean_frozen/amazon_row_all_frozen/vllm/gemma
+[freeze] parse_failures=43983 empty_matrix_cells=0 n_rows=393183
+[freeze] predicate_nl_sha256=79112c4e3c6e2b764000b0845d9784d1e1caf7ba7b35d28b20497aba8eebd5bd
+[freeze] label_matrix_sha256=cbb13a477f443788001ab2e216ccb4c53acee352026ecf48830dd043fd8bcdbc
+[freeze] wrote -> /data/gpfs/projects/punim3020/LM_producer/outputs/clean_frozen/amazon_row_all_frozen/vllm/gemma/freeze.json

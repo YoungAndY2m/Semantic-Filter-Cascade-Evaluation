@@ -1,0 +1,79 @@
+{
+  "dimensions": {
+    "R": {
+      "name": "Reasoning difficulty",
+      "values": {
+        "low": "Can be answered from direct evidence or a single-step judgment.",
+        "heavy": "Requires synthesis, inference, comparison, implication, contradiction, or multi-hop reasoning."
+      }
+    },
+    "D": {
+      "name": "Data dependency (sigma's reliance on the sampled data distribution)",
+      "values": {
+        "low": "sigma robust to resampling -- the truth does not hinge on specific data content (e.g. 'review is positive').",
+        "high": "sigma fragile / strongly conditioned on specific content, swings with the sample (e.g. anchored to a specific topic or entity name; rare or skew-sensitive)."
+      },
+      "assignment": "Assigned from the predicate plus the data distribution, before computing any cross-predicate correlation and without using it.",
+      "notes": [
+        "correlation = hypothesized mechanism + evaluator measurement; it does not enter the D assignment.",
+        "column-ref (single / multi-col-single-row) is an independent structural tag and no longer equals D."
+      ]
+    }
+  },
+  "label_matrix_scope": {
+    "unit": "per-row x per-predicate",
+    "cell_definition": "L[i,j] is whether review_i satisfies predicate_j.",
+    "input_scope": "Each predicate is evaluated on exactly one review row. A predicate may read one or more columns from that same row.",
+    "supported": {
+      "Simple Base-Table Predicate": {
+        "input": "one field from one review row",
+        "output": "L[i,j]",
+        "description": "Single-table filter predicate over one column of the current review row."
+      },
+      "Multi-column (single-row)": {
+        "input": "multiple fields from one review row",
+        "output": "L[i,j]",
+        "description": "Single-table filter predicate over multiple columns of the same current review row."
+      }
+    },
+    "unsupported": {
+      "relational join (review x review)": {
+        "input": "two or more paired review rows",
+        "output": "M[i,k] or another pairwise matrix",
+        "description": "Not in the current P1 label-matrix scope."
+      }
+    },
+    "scope_note": "P1 uses single-table filter selectivity only. Cascade falsification orders multiple filters over the same row set; joint reach is measured from label-column dependence. Relational or semantic join is a separate research line and is not part of the current predicate scope."
+  },
+  "types": {
+    "Simple Base-Table Predicate": "Uses exactly one column from the current review row.",
+    "Multi-column (single-row)": "Uses multiple columns from the same current review row. This is not a relational join.",
+    "Relational join (review x review)": "Unsupported in the current per-row label matrix."
+  },
+  "semantic_relation_taxonomy": {
+    "Equality / Identity": {
+      "exact-equality": "is or is-a semantic identity",
+      "category-membership": "membership in a category"
+    },
+    "Difference / Negation": {
+      "negation": "negation of an attribute",
+      "contradiction / opposition": "semantic opposition or contrast"
+    },
+    "Ordinal / Magnitude": {
+      "quantitative comparison": "numeric or count-based ordering",
+      "degree / intensity": "subjective intensity or strength"
+    },
+    "Temporal": {
+      "absolute-time": "fixed time point or interval",
+      "relative-time / recency": "relative ordering or recency"
+    },
+    "Spatial": {
+      "spatial-relation": "position, containment, or arrangement",
+      "spatial-extent / size": "size, scope, or coverage"
+    },
+    "Pattern / Lexical": {
+      "contains / ILIKE": "substring or keyword presence",
+      "style / topic match": "style or topic match"
+    }
+  }
+}
